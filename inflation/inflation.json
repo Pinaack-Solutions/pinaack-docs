@@ -1,0 +1,902 @@
+[
+  {
+    "id": 2601,
+    "difficulty": 2,
+    "title": "What is inflation?",
+    "description": "Identify the economic phenomenon that affects the general price level.",
+    "hint": "It reduces the purchasing power of money.",
+    "summary": "Inflation is a sustained increase in the general price level of goods and services over time.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Economics, Basic Concepts",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2601, "id": 10201, "title": "A general fall in prices", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2601, "id": 10202, "title": "A sustained rise in the general price level", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2601, "id": 10203, "title": "A rise in national savings only", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2601, "id": 10204, "title": "A decline in population", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2602,
+    "difficulty": 2,
+    "title": "What happens to the purchasing power of money during inflation?",
+    "description": "Understand how rising prices affect the value of money.",
+    "hint": "The same amount of money buys fewer goods.",
+    "summary": "During inflation, the purchasing power of money generally decreases because goods and services become more expensive.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Purchasing Power, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2602, "id": 10205, "title": "It increases", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2602, "id": 10206, "title": "It remains permanently unchanged", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2602, "id": 10207, "title": "It decreases", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2602, "id": 10208, "title": "It becomes unlimited", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2603,
+    "difficulty": 2,
+    "title": "Which institution is responsible for monetary policy in India?",
+    "description": "Identify the central bank that uses monetary policy to maintain price stability.",
+    "hint": "Its headquarters is in Mumbai.",
+    "summary": "The Reserve Bank of India is India's central bank and is responsible for formulating and implementing monetary policy.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, RBI, Monetary Policy, Indian Economy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2603, "id": 10209, "title": "Finance Commission", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2603, "id": 10210, "title": "NITI Aayog", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2603, "id": 10211, "title": "Securities and Exchange Board of India", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2603, "id": 10212, "title": "Reserve Bank of India", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2604,
+    "difficulty": 2,
+    "title": "What is demand-pull inflation?",
+    "description": "Identify the type of inflation caused by rising aggregate demand.",
+    "hint": "Demand grows faster than the economy's ability to supply goods and services.",
+    "summary": "Demand-pull inflation occurs when aggregate demand exceeds the economy's productive capacity, pushing prices upward.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Demand-Pull Inflation, Macroeconomics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2604, "id": 10213, "title": "Inflation caused by falling wages", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2604, "id": 10214, "title": "Inflation caused by a reduction in exports", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2604, "id": 10215, "title": "Inflation caused by excess aggregate demand", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2604, "id": 10216, "title": "Inflation caused only by lower taxes", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2605,
+    "difficulty": 2,
+    "title": "What is cost-push inflation?",
+    "description": "Identify the type of inflation resulting from higher production costs.",
+    "hint": "Think about increases in wages and raw material prices.",
+    "summary": "Cost-push inflation occurs when rising production costs cause businesses to increase the prices of goods and services.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Cost-Push Inflation, Production Costs",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2605, "id": 10217, "title": "Inflation caused by higher production costs", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2605, "id": 10218, "title": "Inflation caused by a fall in consumer demand", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2605, "id": 10219, "title": "Inflation caused by increased savings", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2605, "id": 10220, "title": "Inflation caused by lower government expenditure", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2606,
+    "difficulty": 2,
+    "title": "Which index is primarily used to measure retail inflation in India?",
+    "description": "Identify the index that measures changes in prices paid by consumers.",
+    "hint": "Its abbreviation consists of three letters.",
+    "summary": "The Consumer Price Index (CPI) is the principal measure used for retail inflation in India.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, CPI, Retail Inflation, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2606, "id": 10221, "title": "Index of Industrial Production", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2606, "id": 10222, "title": "Wholesale Price Index", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2606, "id": 10223, "title": "Consumer Price Index", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2606, "id": 10224, "title": "Human Development Index", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2607,
+    "difficulty": 2,
+    "title": "What does WPI stand for in economics?",
+    "description": "Identify the full form of an index used to measure wholesale price changes.",
+    "hint": "It measures prices at the wholesale level.",
+    "summary": "WPI stands for Wholesale Price Index, which tracks changes in prices of goods at the wholesale level.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, WPI, Wholesale Price Index, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2607, "id": 10225, "title": "Weighted Production Indicator", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2607, "id": 10226, "title": "Wholesale Price Index", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2607, "id": 10227, "title": "World Purchasing Indicator", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2607, "id": 10228, "title": "Weighted Price Information", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2608,
+    "difficulty": 2,
+    "title": "Which organisation in India releases the Consumer Price Index data?",
+    "description": "Identify the statistical organisation responsible for compiling and publishing CPI data.",
+    "hint": "It functions under the Ministry of Statistics and Programme Implementation.",
+    "summary": "The National Statistical Office under the Ministry of Statistics and Programme Implementation compiles and releases India's CPI data.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, CPI, NSO, Indian Economy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2608, "id": 10229, "title": "Reserve Bank of India", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2608, "id": 10230, "title": "NITI Aayog", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2608, "id": 10231, "title": "National Statistical Office", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2608, "id": 10232, "title": "Election Commission of India", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2609,
+    "difficulty": 2,
+    "title": "What is deflation?",
+    "description": "Identify the economic condition opposite to inflation.",
+    "hint": "The general price level falls.",
+    "summary": "Deflation is a sustained decline in the general price level of goods and services.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Deflation, Economics, Price Level",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2609, "id": 10233, "title": "A sustained decline in the general price level", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2609, "id": 10234, "title": "A rapid increase in the general price level", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2609, "id": 10235, "title": "An increase in government borrowing", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2609, "id": 10236, "title": "An increase in the money supply", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2610,
+    "difficulty": 2,
+    "title": "What is hyperinflation?",
+    "description": "Identify the term used for an extremely rapid and uncontrolled rise in prices.",
+    "hint": "Money loses purchasing power very quickly.",
+    "summary": "Hyperinflation is an exceptionally high and typically accelerating rate of inflation that severely reduces the purchasing power of money.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Hyperinflation, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2610, "id": 10237, "title": "A complete absence of price changes", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2610, "id": 10238, "title": "A gradual decline in prices", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2610, "id": 10239, "title": "A small increase in prices", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2610, "id": 10240, "title": "An extremely rapid and uncontrolled rise in prices", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2611,
+    "difficulty": 2,
+    "title": "What is stagflation?",
+    "description": "Identify the economic situation in which inflation occurs alongside weak economic performance.",
+    "hint": "It combines stagnation and inflation.",
+    "summary": "Stagflation refers to a situation involving high inflation, slow economic growth or stagnation, and often high unemployment.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Stagflation, Macroeconomics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2611, "id": 10241, "title": "High inflation with economic stagnation", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2611, "id": 10242, "title": "Low inflation with rapid growth", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2611, "id": 10243, "title": "Deflation with full employment", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2611, "id": 10244, "title": "A continuous rise in exports only", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2612,
+    "difficulty": 2,
+    "title": "What is disinflation?",
+    "description": "Identify the situation in which the inflation rate decreases but prices may still rise.",
+    "hint": "The rate of increase in prices becomes slower.",
+    "summary": "Disinflation is a reduction in the rate of inflation. Prices continue to rise, but at a slower rate.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Disinflation, Price Level, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2612, "id": 10245, "title": "A complete disappearance of money", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2612, "id": 10246, "title": "A decline in the inflation rate", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2612, "id": 10247, "title": "A permanent fall in production", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2612, "id": 10248, "title": "An increase in the rate of inflation", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2613,
+    "difficulty": 2,
+    "title": "Which monetary policy instrument can the RBI use to influence inflation by changing the cost of borrowing?",
+    "description": "Identify the policy rate at which the RBI lends short-term funds to banks against eligible collateral.",
+    "hint": "It is a key policy rate announced by the RBI.",
+    "summary": "The repo rate is the rate at which the RBI lends short-term funds to banks against eligible securities and is an important monetary policy tool.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Repo Rate, RBI, Monetary Policy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2613, "id": 10249, "title": "Income tax rate", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2613, "id": 10250, "title": "Customs duty", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2613, "id": 10251, "title": "Repo rate", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2613, "id": 10252, "title": "Corporate tax rate", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2614,
+    "difficulty": 2,
+    "title": "What is the likely effect of an increase in the repo rate on borrowing costs?",
+    "description": "Understand how a tighter monetary policy generally affects loans.",
+    "hint": "Banks may face a higher cost of borrowing from the RBI.",
+    "summary": "An increase in the repo rate generally raises banks' borrowing costs and can lead to higher lending rates, although the actual transmission varies.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Repo Rate, Interest Rates, RBI",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2614, "id": 10253, "title": "Borrowing costs always become zero", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2614, "id": 10254, "title": "Borrowing costs generally increase", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2614, "id": 10255, "title": "All loans are automatically cancelled", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2614, "id": 10256, "title": "Borrowing becomes completely unrestricted", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2615,
+    "difficulty": 2,
+    "title": "What is the main objective of inflation targeting?",
+    "description": "Identify the central purpose of an inflation-targeting framework.",
+    "hint": "It focuses on keeping price increases within a desired range.",
+    "summary": "Inflation targeting aims to maintain inflation near a publicly announced target or within a specified range, supporting price stability.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Inflation Targeting, Price Stability, Monetary Policy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2615, "id": 10257, "title": "Maintaining price stability", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2615, "id": 10258, "title": "Eliminating all taxation", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2615, "id": 10259, "title": "Guaranteeing profits for every business", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2615, "id": 10260, "title": "Preventing all imports", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2616,
+    "difficulty": 2,
+    "title": "What is the notified inflation target for India under the flexible inflation targeting framework for the period April 2021 to March 2026?",
+    "description": "Recall the central inflation target and its tolerance band.",
+    "hint": "The target is expressed as a percentage with a two-percentage-point band on either side.",
+    "summary": "For April 2021 to March 2026, India's notified CPI inflation target was 4%, with a tolerance band of 2% to 6%.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, India, Inflation Target, RBI",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2616, "id": 10261, "title": "2% with a band of 0% to 4%", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2616, "id": 10262, "title": "6% with a band of 4% to 8%", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2616, "id": 10263, "title": "5% with a band of 3% to 7%", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2616, "id": 10264, "title": "4% with a band of 2% to 6%", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2617,
+    "difficulty": 2,
+    "title": "Which committee is responsible for determining the policy interest rate under India's monetary policy framework?",
+    "description": "Identify the committee established under the RBI Act to decide the policy rate.",
+    "hint": "Its abbreviation has three letters.",
+    "summary": "The Monetary Policy Committee (MPC) determines the policy repo rate required to achieve the inflation target.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Monetary Policy Committee, RBI, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2617, "id": 10265, "title": "Finance Commission", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2617, "id": 10266, "title": "Monetary Policy Committee", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2617, "id": 10267, "title": "GST Council", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2617, "id": 10268, "title": "Election Commission", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2618,
+    "difficulty": 2,
+    "title": "How many members are there in India's Monetary Policy Committee?",
+    "description": "Recall the total membership of the MPC.",
+    "hint": "Three members are from the RBI and three are appointed by the Central Government.",
+    "summary": "India's Monetary Policy Committee has six members: three from the RBI and three external members appointed by the Central Government.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, MPC, RBI, Indian Economy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2618, "id": 10269, "title": "Four", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2618, "id": 10270, "title": "Eight", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2618, "id": 10271, "title": "Six", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2618, "id": 10272, "title": "Ten", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2619,
+    "difficulty": 2,
+    "title": "What is the reverse repo rate?",
+    "description": "Identify the rate associated with the RBI borrowing funds from commercial banks.",
+    "hint": "It concerns banks parking funds with the central bank.",
+    "summary": "The reverse repo rate is the rate at which the RBI borrows money from banks against eligible securities under the conventional reverse repo facility.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Reverse Repo Rate, RBI, Monetary Policy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2619, "id": 10273, "title": "The rate at which banks lend to customers", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2619, "id": 10274, "title": "The rate at which the government collects taxes", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2619, "id": 10275, "title": "The rate at which the RBI borrows from banks", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2619, "id": 10276, "title": "The rate at which companies issue shares", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2620,
+    "difficulty": 2,
+    "title": "What is the Cash Reserve Ratio (CRR)?",
+    "description": "Identify the reserve requirement imposed on scheduled banks by the RBI.",
+    "hint": "It is maintained as cash balances with the central bank.",
+    "summary": "CRR is the proportion of a bank's net demand and time liabilities that it must maintain as cash balance with the RBI.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, CRR, Banking, RBI",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2620, "id": 10277, "title": "The share of deposits invested in gold", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2620, "id": 10278, "title": "The tax imposed on bank profits", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2620, "id": 10279, "title": "The amount banks lend to the government", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2620, "id": 10280, "title": "The proportion of deposits banks must keep as cash with the RBI", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2621,
+    "difficulty": 2,
+    "title": "What is the Statutory Liquidity Ratio (SLR)?",
+    "description": "Identify the reserve requirement involving liquid assets maintained by banks.",
+    "hint": "Eligible assets include cash, gold and approved securities.",
+    "summary": "SLR is the proportion of a bank's net demand and time liabilities that must be maintained in specified liquid assets.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, SLR, Banking, RBI",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2621, "id": 10281, "title": "A tax on international trade", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2621, "id": 10282, "title": "A minimum wage requirement", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2621, "id": 10283, "title": "The proportion of deposits maintained in specified liquid assets", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2621, "id": 10284, "title": "The rate charged on government bonds", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2622,
+    "difficulty": 2,
+    "title": "What is the usual effect of increasing the Cash Reserve Ratio on banks' lending capacity?",
+    "description": "Understand how a higher reserve requirement affects funds available for lending.",
+    "hint": "Banks must keep a larger share of their liabilities with the RBI.",
+    "summary": "An increase in CRR generally reduces the funds available to banks for lending, which can help moderate credit growth and inflationary pressure.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, CRR, Credit, Monetary Policy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2622, "id": 10285, "title": "It generally decreases", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2622, "id": 10286, "title": "It always doubles", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2622, "id": 10287, "title": "It becomes unlimited", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2622, "id": 10288, "title": "It remains completely unaffected in all cases", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2623,
+    "difficulty": 2,
+    "title": "Which type of inflation occurs when the prices of imported goods rise due to higher international prices or currency depreciation?",
+    "description": "Identify inflation transmitted through the cost of imports.",
+    "hint": "It originates partly outside the domestic economy.",
+    "summary": "Imported inflation occurs when higher foreign prices or domestic currency depreciation raise the domestic cost of imported goods and inputs.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Imported Inflation, Exchange Rate, International Trade",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2623, "id": 10289, "title": "Structural deflation", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2623, "id": 10290, "title": "Imported inflation", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2623, "id": 10291, "title": "Demand contraction", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2623, "id": 10292, "title": "Seasonal unemployment", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2624,
+    "difficulty": 2,
+    "title": "How can depreciation of a country's currency contribute to inflation?",
+    "description": "Understand the relationship between exchange rates and imported goods.",
+    "hint": "Imported products may become more expensive in domestic currency.",
+    "summary": "Currency depreciation can make imports more expensive in domestic currency, increasing production costs and consumer prices.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Currency Depreciation, Exchange Rates, Imported Inflation",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2624, "id": 10293, "title": "It makes every import free", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2624, "id": 10294, "title": "It automatically eliminates domestic demand", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2624, "id": 10295, "title": "It reduces all production costs", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2624, "id": 10296, "title": "It can increase the domestic cost of imports", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2625,
+    "difficulty": 2,
+    "title": "Which group is generally more vulnerable to the effects of inflation?",
+    "description": "Identify the group whose income may not adjust quickly when prices rise.",
+    "hint": "Think about people receiving fixed pensions or fixed nominal incomes.",
+    "summary": "People on fixed incomes can be particularly vulnerable to inflation because their purchasing power falls when prices rise faster than their income.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Fixed Income, Purchasing Power, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2625, "id": 10297, "title": "People receiving fixed nominal incomes", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2625, "id": 10298, "title": "Businesses that can freely adjust prices", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2625, "id": 10299, "title": "All exporters equally", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2625, "id": 10300, "title": "All borrowers equally", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2626,
+    "difficulty": 2,
+    "title": "How can unexpected inflation affect borrowers with fixed-rate loans?",
+    "description": "Understand how inflation changes the real value of debt repayments.",
+    "hint": "The money repaid may have less purchasing power than when it was borrowed.",
+    "summary": "Unexpected inflation can benefit borrowers with fixed-rate debt because they repay in money with lower purchasing power, assuming their nominal income and other conditions are considered.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Borrowers, Fixed Interest Rates, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2626, "id": 10301, "title": "Their principal is automatically cancelled", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2626, "id": 10302, "title": "Their real debt burden may decrease", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2626, "id": 10303, "title": "Their nominal interest rate must become zero", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2626, "id": 10304, "title": "They no longer need to repay the loan", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2627,
+    "difficulty": 2,
+    "title": "What is the real interest rate approximately equal to?",
+    "description": "Recall the relationship between nominal interest rates and inflation.",
+    "hint": "Subtract the inflation rate from the nominal interest rate.",
+    "summary": "The approximate real interest rate is the nominal interest rate minus the inflation rate.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Real Interest Rate, Nominal Interest Rate, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2627, "id": 10305, "title": "Nominal interest rate plus inflation rate", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2627, "id": 10306, "title": "Inflation rate multiplied by nominal interest rate", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2627, "id": 10307, "title": "Nominal interest rate minus inflation rate", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2627, "id": 10308, "title": "Inflation rate divided by population", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2628,
+    "difficulty": 2,
+    "title": "If the nominal interest rate is 8% and inflation is 5%, what is the approximate real interest rate?",
+    "description": "Apply the simple approximation used to calculate real interest rates.",
+    "hint": "Subtract 5 from 8.",
+    "summary": "The approximate real interest rate is 8% minus 5%, which equals 3%.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Real Interest Rate, Numerical Questions, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2628, "id": 10309, "title": "13%", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2628, "id": 10310, "title": "5%", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2628, "id": 10311, "title": "8%", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2628, "id": 10312, "title": "3%", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2629,
+    "difficulty": 2,
+    "title": "What is core inflation generally intended to measure?",
+    "description": "Identify the inflation measure that excludes selected volatile price categories.",
+    "hint": "Food and energy prices are commonly excluded.",
+    "summary": "Core inflation generally excludes volatile items such as food and energy to help identify underlying inflation trends.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Core Inflation, CPI, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2629, "id": 10313, "title": "Inflation excluding volatile components such as food and energy", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2629, "id": 10314, "title": "Inflation in imported luxury goods only", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2629, "id": 10315, "title": "Inflation in agricultural wages only", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2629, "id": 10316, "title": "Inflation caused only by government borrowing", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2630,
+    "difficulty": 2,
+    "title": "Which component usually has a significant weight in India's Consumer Price Index?",
+    "description": "Identify the broad expenditure category with a substantial weight in the CPI basket.",
+    "hint": "It includes cereals, vegetables, milk and other edible products.",
+    "summary": "Food and beverages form a substantial component of India's CPI basket and strongly influence retail inflation.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, CPI, Food Inflation, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2630, "id": 10317, "title": "Precious metals only", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2630, "id": 10318, "title": "Space exploration equipment", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2630, "id": 10319, "title": "Food and beverages", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2630, "id": 10320, "title": "Luxury yachts", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2631,
+    "difficulty": 2,
+    "title": "What is food inflation?",
+    "description": "Identify the rise in prices associated with food items.",
+    "hint": "It includes changes in prices of cereals, vegetables and other food products.",
+    "summary": "Food inflation refers to an increase in the prices of food items over a period of time.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Food Inflation, Food Prices, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2631, "id": 10321, "title": "A fall in food production only", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2631, "id": 10322, "title": "An increase in the prices of food items", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2631, "id": 10323, "title": "A decline in agricultural exports", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2631, "id": 10324, "title": "A reduction in food consumption", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2632,
+    "difficulty": 2,
+    "title": "Which natural event can contribute to food inflation by reducing agricultural supply?",
+    "description": "Identify an event that can damage crops and disrupt food production.",
+    "hint": "It involves an extended period of insufficient rainfall.",
+    "summary": "A drought can reduce crop production and food supply, potentially increasing food prices.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Food Inflation, Drought, Agriculture",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2632, "id": 10325, "title": "A drought", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2632, "id": 10326, "title": "A rise in literacy", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2632, "id": 10327, "title": "An increase in school enrolment", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2632, "id": 10328, "title": "A decline in tourism", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2633,
+    "difficulty": 2,
+    "title": "What is the base year used for India's current Consumer Price Index series for the combined rural and urban population?",
+    "description": "Recall the base year of the CPI series commonly used in Indian economic statistics.",
+    "hint": "It is the year 2012.",
+    "summary": "The existing CPI series for India uses 2012 as its base year.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, CPI, Base Year, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2633, "id": 10329, "title": "2001", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2633, "id": 10330, "title": "2010", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2633, "id": 10331, "title": "2012", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2633, "id": 10332, "title": "2020", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2634,
+    "difficulty": 2,
+    "title": "Which measure compares the price level of the current period with that of a base period?",
+    "description": "Identify the statistical measure used to track changes in prices over time.",
+    "hint": "It is commonly expressed as an index number.",
+    "summary": "A price index measures the relative change in prices compared with a selected base period.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Price Index, Statistics, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2634, "id": 10333, "title": "Literacy ratio", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2634, "id": 10334, "title": "Birth rate", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2634, "id": 10335, "title": "Employment ratio", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2634, "id": 10336, "title": "Price index", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2635,
+    "difficulty": 2,
+    "title": "Which of the following is a possible consequence of prolonged high inflation?",
+    "description": "Identify an economic and social effect of persistent price increases.",
+    "hint": "Households may struggle to afford the same basket of goods.",
+    "summary": "Prolonged high inflation can erode purchasing power, especially when wages and incomes do not rise at the same pace.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Economic Effects, Purchasing Power, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2635, "id": 10337, "title": "An automatic increase in everyone's real income", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2635, "id": 10338, "title": "A permanent end to scarcity", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2635, "id": 10339, "title": "An erosion of purchasing power", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2635, "id": 10340, "title": "A guaranteed fall in all production costs", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2636,
+    "difficulty": 2,
+    "title": "Which fiscal policy measure can help reduce demand-pull inflation?",
+    "description": "Identify a government action that can reduce aggregate demand.",
+    "hint": "It involves reducing public spending or increasing taxes.",
+    "summary": "Reducing government expenditure or increasing taxes can lower aggregate demand and help reduce demand-pull inflation.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Fiscal Policy, Demand-Pull Inflation, Government Spending",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2636, "id": 10341, "title": "Increasing government expenditure without limits", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2636, "id": 10342, "title": "Reducing all taxes while demand is excessive", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2636, "id": 10343, "title": "Increasing subsidies in every sector", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2636, "id": 10344, "title": "Reducing government expenditure", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2637,
+    "difficulty": 2,
+    "title": "What is the Phillips curve traditionally used to illustrate?",
+    "description": "Identify the relationship traditionally studied in macroeconomics using this curve.",
+    "hint": "It concerns inflation and unemployment.",
+    "summary": "The traditional Phillips curve illustrates an inverse short-run relationship between inflation and unemployment, though the relationship can vary over time.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Phillips Curve, Unemployment, Macroeconomics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2637, "id": 10345, "title": "The relationship between inflation and unemployment", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2637, "id": 10346, "title": "The relationship between rainfall and population", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2637, "id": 10347, "title": "The relationship between exports and literacy", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2637, "id": 10348, "title": "The relationship between savings and land area", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2638,
+    "difficulty": 2,
+    "title": "What is creeping inflation?",
+    "description": "Identify the term for a relatively slow and gradual rise in prices.",
+    "hint": "It occurs at a low rate.",
+    "summary": "Creeping inflation refers to a relatively mild and gradual increase in the general price level.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Creeping Inflation, Types of Inflation, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2638, "id": 10349, "title": "A sudden collapse in prices", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2638, "id": 10350, "title": "A rapid and uncontrolled price rise", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2638, "id": 10351, "title": "A relatively slow and gradual rise in prices", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2638, "id": 10352, "title": "A complete freeze in economic activity", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2639,
+    "difficulty": 2,
+    "title": "What is galloping inflation?",
+    "description": "Identify the type of inflation involving very high and rapidly rising prices.",
+    "hint": "It is more severe than creeping inflation.",
+    "summary": "Galloping inflation refers to a very high rate of inflation in which prices rise rapidly.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Galloping Inflation, Types of Inflation, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2639, "id": 10353, "title": "A stable price level", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2639, "id": 10354, "title": "A slow decline in prices", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2639, "id": 10355, "title": "A small seasonal price change", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2639, "id": 10356, "title": "A very high and rapid rise in prices", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2640,
+    "difficulty": 2,
+    "title": "What is open inflation?",
+    "description": "Identify the situation in which price increases are openly reflected in the market.",
+    "hint": "Prices are not prevented from rising through strict price controls.",
+    "summary": "Open inflation occurs when increases in aggregate demand or costs are reflected in rising market prices rather than being suppressed by price controls.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Open Inflation, Price Controls, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2640, "id": 10357, "title": "A situation where market prices are allowed to rise", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2640, "id": 10358, "title": "A situation where all prices are fixed permanently", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2640, "id": 10359, "title": "A complete absence of market transactions", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2640, "id": 10360, "title": "A fall in the general price level", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2641,
+    "difficulty": 2,
+    "title": "What is suppressed inflation?",
+    "description": "Identify the inflationary situation in which official controls prevent price rises from appearing fully in recorded market prices.",
+    "hint": "Price controls may create shortages or queues.",
+    "summary": "Suppressed inflation occurs when government controls, rationing or other restrictions prevent underlying inflationary pressure from being fully reflected in official market prices.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Suppressed Inflation, Price Controls, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2641, "id": 10361, "title": "A complete elimination of demand", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2641, "id": 10362, "title": "A situation where underlying price pressure is held back by controls", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2641, "id": 10363, "title": "A rise in production without any price change", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2641, "id": 10364, "title": "A permanent increase in exports", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2642,
+    "difficulty": 2,
+    "title": "What is headline inflation?",
+    "description": "Identify the inflation measure that reflects the overall consumer price basket.",
+    "hint": "Unlike core inflation, it includes food and energy.",
+    "summary": "Headline inflation measures the overall rate of price change, including volatile categories such as food and energy.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Headline Inflation, Core Inflation, CPI",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2642, "id": 10365, "title": "Inflation excluding all consumer goods", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2642, "id": 10366, "title": "Inflation measured only in industrial wages", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2642, "id": 10367, "title": "The overall inflation measure including food and energy", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2642, "id": 10368, "title": "The rate of change in exports only", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2643,
+    "difficulty": 2,
+    "title": "Which measure of inflation is commonly used by the RBI for its inflation-targeting framework in India?",
+    "description": "Identify the price index specified in India's flexible inflation-targeting framework.",
+    "hint": "It measures consumer-level prices.",
+    "summary": "India's flexible inflation-targeting framework uses headline inflation measured by the Consumer Price Index.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, RBI, CPI, Inflation Targeting",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2643, "id": 10369, "title": "Consumer Price Index", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2643, "id": 10370, "title": "Index of Industrial Production", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2643, "id": 10371, "title": "Human Development Index", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2643, "id": 10372, "title": "Wholesale trade volume index", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2644,
+    "difficulty": 2,
+    "title": "Which of the following is a common supply-side cause of inflation?",
+    "description": "Identify a disruption that can raise the cost of producing or transporting goods.",
+    "hint": "It can make energy and transportation more expensive.",
+    "summary": "A sharp increase in energy prices can raise production and transportation costs, contributing to cost-push inflation.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Supply Shock, Cost-Push Inflation, Energy Prices",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2644, "id": 10373, "title": "A decline in production costs", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2644, "id": 10374, "title": "A reduction in transport charges", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2644, "id": 10375, "title": "An increase in agricultural productivity", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2644, "id": 10376, "title": "A sharp increase in energy prices", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2645,
+    "difficulty": 2,
+    "title": "How can an increase in crude oil prices affect inflation in India?",
+    "description": "Understand the impact of higher oil prices on fuel, transport and production costs.",
+    "hint": "India imports a substantial quantity of crude oil.",
+    "summary": "Higher crude oil prices can raise fuel, transport and manufacturing costs, contributing to inflationary pressure in India.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Crude Oil, India, Cost-Push Inflation",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2645, "id": 10377, "title": "It can increase fuel and transportation costs", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2645, "id": 10378, "title": "It always eliminates food prices", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2645, "id": 10379, "title": "It automatically increases agricultural output", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2645, "id": 10380, "title": "It guarantees a fall in all consumer prices", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2646,
+    "difficulty": 2,
+    "title": "What is the general effect of inflation on the real value of cash savings?",
+    "description": "Understand how rising prices affect money held without an inflation-adjusted return.",
+    "hint": "A fixed amount of money buys less over time.",
+    "summary": "Inflation reduces the real purchasing power of cash savings when the return on those savings does not keep pace with inflation.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Savings, Real Value, Personal Finance",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2646, "id": 10381, "title": "It always doubles their purchasing power", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2646, "id": 10382, "title": "It has no possible effect on purchasing power", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2646, "id": 10383, "title": "It can reduce their real purchasing power", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2646, "id": 10384, "title": "It automatically converts savings into assets", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2647,
+    "difficulty": 2,
+    "title": "What is the inflation rate if the Consumer Price Index rises from 150 to 165?",
+    "description": "Calculate the percentage increase in the price index.",
+    "hint": "Divide the increase by the original index and multiply by 100.",
+    "summary": "The increase is 15 points. The inflation rate is (15 divided by 150) multiplied by 100, which equals 10%.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, CPI, Numerical Questions, Percentage Calculation",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2647, "id": 10385, "title": "5%", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2647, "id": 10386, "title": "15%", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2647, "id": 10387, "title": "10%", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2647, "id": 10388, "title": "20%", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2648,
+    "difficulty": 2,
+    "title": "What is the main purpose of an expansionary monetary policy during a period of weak economic activity?",
+    "description": "Identify the policy objective associated with lower interest rates and easier credit conditions.",
+    "hint": "It seeks to encourage borrowing, spending and investment.",
+    "summary": "Expansionary monetary policy aims to stimulate aggregate demand by making financial conditions more supportive of borrowing and spending.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Expansionary Monetary Policy, RBI, Economic Growth",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2648, "id": 10389, "title": "To stop all bank lending", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2648, "id": 10390, "title": "To increase all taxes immediately", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2648, "id": 10391, "title": "To eliminate every form of investment", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2648, "id": 10392, "title": "To encourage borrowing, spending and investment", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2649,
+    "difficulty": 2,
+    "title": "What is the main objective of contractionary monetary policy when inflation is excessively high?",
+    "description": "Identify the purpose of tightening monetary conditions.",
+    "hint": "It aims to reduce excessive aggregate demand.",
+    "summary": "Contractionary monetary policy aims to moderate aggregate demand and reduce inflationary pressure, often through higher interest rates or tighter liquidity.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Contractionary Monetary Policy, RBI, Price Stability",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2649, "id": 10393, "title": "To increase excessive borrowing", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2649, "id": 10394, "title": "To reduce aggregate demand and inflationary pressure", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2649, "id": 10395, "title": "To guarantee higher prices for every product", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2649, "id": 10396, "title": "To remove the need for banking regulation", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2650,
+    "difficulty": 2,
+    "title": "Which economic concept describes the rate at which the general price level rises over a specified period?",
+    "description": "Identify the measure commonly reported as an annual percentage.",
+    "hint": "It is commonly calculated using a consumer or wholesale price index.",
+    "summary": "The inflation rate measures the percentage change in a general price index over a specified period.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Inflation, Inflation Rate, Price Index, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2650, "id": 10397, "title": "Gross domestic product", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2650, "id": 10398, "title": "Fiscal deficit", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2650, "id": 10399, "title": "Inflation rate", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2650, "id": 10400, "title": "Exchange rate", "tenantId": 4, "isAnswer": false }
+    ]
+  }
+]
