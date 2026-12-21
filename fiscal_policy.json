@@ -1,0 +1,902 @@
+[
+  {
+    "id": 2651,
+    "difficulty": 2,
+    "title": "What is fiscal policy?",
+    "description": "Identify the government policy concerned with taxation and public expenditure.",
+    "hint": "It is implemented through the government budget.",
+    "summary": "Fiscal policy refers to the use of government spending, taxation and borrowing to influence economic activity.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Government Budget, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2651, "id": 10401, "title": "A policy related only to foreign trade", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2651, "id": 10402, "title": "A policy related to government taxation and expenditure", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2651, "id": 10403, "title": "A policy related only to currency printing", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2651, "id": 10404, "title": "A policy related only to private investment", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2652,
+    "difficulty": 2,
+    "title": "Who formulates fiscal policy in India?",
+    "description": "Identify the authority responsible for framing the Union Government's fiscal policy.",
+    "hint": "It is part of the Central Government.",
+    "summary": "The Government of India formulates fiscal policy through its budgetary and taxation decisions, with the Ministry of Finance playing a central role.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, India, Ministry of Finance, Indian Economy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2652, "id": 10405, "title": "Election Commission of India", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2652, "id": 10406, "title": "Supreme Court of India", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2652, "id": 10407, "title": "Government of India", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2652, "id": 10408, "title": "Reserve Bank of India alone", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2653,
+    "difficulty": 2,
+    "title": "What is expansionary fiscal policy?",
+    "description": "Identify the fiscal approach used to stimulate economic activity.",
+    "hint": "It may involve higher government spending or lower taxes.",
+    "summary": "Expansionary fiscal policy aims to increase aggregate demand through measures such as higher government expenditure or lower taxation.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Expansionary Policy, Aggregate Demand",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2653, "id": 10409, "title": "Increasing taxes and reducing public spending", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2653, "id": 10410, "title": "Reducing all government investment", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2653, "id": 10411, "title": "Eliminating government borrowing completely", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2653, "id": 10412, "title": "Increasing government spending or reducing taxes", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2654,
+    "difficulty": 2,
+    "title": "What is contractionary fiscal policy?",
+    "description": "Identify the policy approach used to reduce excessive aggregate demand.",
+    "hint": "It can involve higher taxes or lower government expenditure.",
+    "summary": "Contractionary fiscal policy seeks to reduce aggregate demand through measures such as increasing taxes or reducing government spending.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Contractionary Policy, Aggregate Demand",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2654, "id": 10413, "title": "Increasing government expenditure without limits", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2654, "id": 10414, "title": "Reducing every form of taxation", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2654, "id": 10415, "title": "Increasing taxes or reducing government spending", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2654, "id": 10416, "title": "Increasing subsidies in all sectors", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2655,
+    "difficulty": 2,
+    "title": "What is the primary objective of fiscal policy?",
+    "description": "Identify the broad economic purpose of government taxation and spending decisions.",
+    "hint": "It can influence growth, employment and price stability.",
+    "summary": "Fiscal policy is used to influence economic growth, employment, income distribution and macroeconomic stability.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Economic Growth, Employment, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2655, "id": 10417, "title": "Promoting economic stability and growth", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2655, "id": 10418, "title": "Controlling the weather", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2655, "id": 10419, "title": "Determining the population of every state", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2655, "id": 10420, "title": "Managing private company ownership only", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2656,
+    "difficulty": 2,
+    "title": "Which document presents the estimated receipts and expenditure of the Government of India for a financial year?",
+    "description": "Identify the constitutional financial statement presented annually by the Union Government.",
+    "hint": "It is commonly known as the Union Budget.",
+    "summary": "The Annual Financial Statement presents the estimated receipts and expenditure of the Government of India for a financial year under Article 112 of the Constitution.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Union Budget, Article 112, Indian Constitution",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2656, "id": 10421, "title": "Economic Census", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2656, "id": 10422, "title": "Finance Commission Report", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2656, "id": 10423, "title": "Annual Financial Statement", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2656, "id": 10424, "title": "Monetary Policy Report", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2657,
+    "difficulty": 2,
+    "title": "Which Article of the Indian Constitution deals with the Annual Financial Statement?",
+    "description": "Recall the constitutional provision concerning the Union Budget.",
+    "hint": "It is Article 112.",
+    "summary": "Article 112 of the Indian Constitution provides for the Annual Financial Statement.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Indian Constitution, Article 112, Union Budget",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2657, "id": 10425, "title": "Article 110", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2657, "id": 10426, "title": "Article 112", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2657, "id": 10427, "title": "Article 123", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2657, "id": 10428, "title": "Article 148", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2658,
+    "difficulty": 2,
+    "title": "Which ministry is primarily responsible for preparing the Union Budget in India?",
+    "description": "Identify the ministry responsible for the preparation of the Union Government's budget.",
+    "hint": "It manages the country's public finances.",
+    "summary": "The Ministry of Finance is primarily responsible for preparing the Union Budget of India.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Union Budget, Ministry of Finance, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2658, "id": 10429, "title": "Ministry of Home Affairs", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2658, "id": 10430, "title": "Ministry of External Affairs", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2658, "id": 10431, "title": "Ministry of Education", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2658, "id": 10432, "title": "Ministry of Finance", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2659,
+    "difficulty": 2,
+    "title": "What is a fiscal deficit?",
+    "description": "Identify the budgetary situation in which total expenditure exceeds receipts excluding borrowings.",
+    "hint": "Borrowings are not counted as receipts for this calculation.",
+    "summary": "Fiscal deficit is the excess of total government expenditure over total receipts excluding borrowings.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Fiscal Deficit, Government Budget, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2659, "id": 10433, "title": "Excess of total expenditure over total receipts excluding borrowings", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2659, "id": 10434, "title": "Excess of exports over imports", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2659, "id": 10435, "title": "Excess of tax revenue over expenditure", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2659, "id": 10436, "title": "Excess of savings over investment", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2660,
+    "difficulty": 2,
+    "title": "What is a revenue deficit?",
+    "description": "Identify the difference between revenue expenditure and revenue receipts.",
+    "hint": "It concerns the revenue account of the government.",
+    "summary": "Revenue deficit occurs when the government's revenue expenditure exceeds its revenue receipts.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Revenue Deficit, Government Budget, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2660, "id": 10437, "title": "Capital receipts exceeding capital expenditure", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2660, "id": 10438, "title": "Revenue receipts exceeding revenue expenditure", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2660, "id": 10439, "title": "Revenue expenditure exceeding revenue receipts", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2660, "id": 10440, "title": "Exports exceeding imports", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2661,
+    "difficulty": 2,
+    "title": "What is the primary deficit?",
+    "description": "Identify the fiscal deficit after excluding interest payments.",
+    "hint": "Subtract interest payments from the fiscal deficit.",
+    "summary": "Primary deficit is calculated by subtracting interest payments from the fiscal deficit.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Primary Deficit, Fiscal Deficit, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2661, "id": 10441, "title": "Revenue deficit plus interest payments", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2661, "id": 10442, "title": "Fiscal deficit minus interest payments", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2661, "id": 10443, "title": "Tax revenue minus capital expenditure", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2661, "id": 10444, "title": "Total expenditure minus revenue expenditure", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2662,
+    "difficulty": 2,
+    "title": "Which of the following is a revenue receipt of the government?",
+    "description": "Identify a receipt that does not create a liability or reduce government assets.",
+    "hint": "It is collected through compulsory payments.",
+    "summary": "Tax revenue is a revenue receipt because it does not create a repayment liability for the government.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Revenue Receipts, Tax Revenue, Government Budget",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2662, "id": 10445, "title": "Borrowings from the market", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2662, "id": 10446, "title": "Recovery of loans", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2662, "id": 10447, "title": "Disinvestment proceeds", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2662, "id": 10448, "title": "Tax revenue", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2663,
+    "difficulty": 2,
+    "title": "Which of the following is a capital receipt of the government?",
+    "description": "Identify a receipt that either creates a liability or reduces government assets.",
+    "hint": "It involves funds that the government must repay.",
+    "summary": "Government borrowings are capital receipts because they create liabilities that must generally be repaid.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Capital Receipts, Government Borrowing, Budget",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2663, "id": 10449, "title": "Income tax collection", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2663, "id": 10450, "title": "Goods and Services Tax collection", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2663, "id": 10451, "title": "Government borrowings", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2663, "id": 10452, "title": "Fees collected for government services", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2664,
+    "difficulty": 2,
+    "title": "Which of the following is an example of revenue expenditure?",
+    "description": "Identify expenditure generally incurred for the regular functioning of government.",
+    "hint": "It includes recurring administrative costs.",
+    "summary": "Government salaries are generally classified as revenue expenditure because they are recurring expenses for administration and services.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Revenue Expenditure, Government Budget, Public Finance",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2664, "id": 10453, "title": "Construction of a new highway", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2664, "id": 10454, "title": "Construction of a government hospital building", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2664, "id": 10455, "title": "Purchase of land for a railway project", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2664, "id": 10456, "title": "Payment of government employees' salaries", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2665,
+    "difficulty": 2,
+    "title": "Which of the following is an example of capital expenditure?",
+    "description": "Identify government spending that creates an asset or reduces a liability.",
+    "hint": "It involves building a long-term public facility.",
+    "summary": "Construction of a highway is capital expenditure because it creates a durable public asset.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Capital Expenditure, Infrastructure, Government Budget",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2665, "id": 10457, "title": "Payment of office electricity bills", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2665, "id": 10458, "title": "Construction of a new national highway", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2665, "id": 10459, "title": "Payment of regular administrative salaries", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2665, "id": 10460, "title": "Payment of routine office expenses", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2666,
+    "difficulty": 2,
+    "title": "What is a balanced budget?",
+    "description": "Identify the budgetary situation in which estimated receipts equal estimated expenditure.",
+    "hint": "Neither a surplus nor a deficit is planned.",
+    "summary": "A balanced budget is one in which total estimated receipts equal total estimated expenditure.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Balanced Budget, Government Budget, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2666, "id": 10461, "title": "Government expenditure exceeds receipts", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2666, "id": 10462, "title": "Government receipts exceed expenditure", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2666, "id": 10463, "title": "Government receipts equal expenditure", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2666, "id": 10464, "title": "Government expenditure is always zero", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2667,
+    "difficulty": 2,
+    "title": "What is a surplus budget?",
+    "description": "Identify the budgetary situation in which receipts are greater than expenditure.",
+    "hint": "The government collects more than it spends.",
+    "summary": "A surplus budget occurs when total government receipts exceed total government expenditure.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Surplus Budget, Government Budget, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2667, "id": 10465, "title": "Total expenditure is greater than receipts", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2667, "id": 10466, "title": "Receipts and expenditure are equal", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2667, "id": 10467, "title": "The government does not collect revenue", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2667, "id": 10468, "title": "Total receipts are greater than total expenditure", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2668,
+    "difficulty": 2,
+    "title": "What is a deficit budget?",
+    "description": "Identify the budgetary situation in which expenditure exceeds receipts.",
+    "hint": "The government spends more than its non-borrowed receipts.",
+    "summary": "A deficit budget occurs when government expenditure exceeds government receipts for the relevant budget calculation.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Deficit Budget, Government Budget, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2668, "id": 10469, "title": "Total expenditure exceeds total receipts", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2668, "id": 10470, "title": "Receipts equal expenditure", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2668, "id": 10471, "title": "Receipts exceed expenditure", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2668, "id": 10472, "title": "There is no government expenditure", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2669,
+    "difficulty": 2,
+    "title": "What is direct tax?",
+    "description": "Identify a tax whose burden is generally borne by the person on whom it is imposed.",
+    "hint": "Income tax is a common example.",
+    "summary": "A direct tax is imposed directly on an individual or organisation, and its burden is generally not shifted to another person.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Direct Tax, Taxation, Indian Economy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2669, "id": 10473, "title": "A tax collected only on imports", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2669, "id": 10474, "title": "A tax imposed directly on income or profits", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2669, "id": 10475, "title": "A tax charged only on retail purchases", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2669, "id": 10476, "title": "A tax collected only on transportation", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2670,
+    "difficulty": 2,
+    "title": "Which of the following is an example of an indirect tax in India?",
+    "description": "Identify a tax levied on the supply of goods and services.",
+    "hint": "It is commonly abbreviated as GST.",
+    "summary": "Goods and Services Tax is an indirect tax levied on the supply of goods and services in India.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Indirect Tax, GST, Indian Economy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2670, "id": 10477, "title": "Personal income tax", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2670, "id": 10478, "title": "Corporate income tax", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2670, "id": 10479, "title": "Goods and Services Tax", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2670, "id": 10480, "title": "Tax on individual salary income", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2671,
+    "difficulty": 2,
+    "title": "What is progressive taxation?",
+    "description": "Identify the tax system in which the tax rate increases as taxable income rises.",
+    "hint": "Higher-income groups face higher marginal tax rates.",
+    "summary": "Under progressive taxation, the applicable marginal tax rate generally increases as the taxable income of a taxpayer rises.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Progressive Taxation, Tax System, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2671, "id": 10481, "title": "A system where the tax rate increases with taxable income", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2671, "id": 10482, "title": "A system where everyone pays the same fixed amount regardless of income", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2671, "id": 10483, "title": "A system where tax rates always decrease with income", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2671, "id": 10484, "title": "A system where no taxes are collected", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2672,
+    "difficulty": 2,
+    "title": "What is proportional taxation?",
+    "description": "Identify the tax system in which the same tax rate applies to all taxable income levels.",
+    "hint": "The percentage rate remains constant.",
+    "summary": "Proportional taxation applies a constant tax rate to taxable income regardless of the income level.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Proportional Taxation, Taxation, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2672, "id": 10485, "title": "A tax system with rising marginal tax rates", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2672, "id": 10486, "title": "A tax system with falling marginal tax rates", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2672, "id": 10487, "title": "A tax system where only businesses pay tax", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2672, "id": 10488, "title": "A tax system with a constant tax rate", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2673,
+    "difficulty": 2,
+    "title": "What is regressive taxation?",
+    "description": "Identify the tax system in which the tax burden as a proportion of income tends to fall as income rises.",
+    "hint": "Lower-income groups bear a relatively larger burden.",
+    "summary": "A regressive tax takes a larger proportion of income from lower-income groups than from higher-income groups.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Regressive Taxation, Taxation, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2673, "id": 10489, "title": "A tax system where the rate rises with income", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2673, "id": 10490, "title": "A tax system where all income is exempt", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2673, "id": 10491, "title": "A tax system where the tax burden as a share of income falls as income rises", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2673, "id": 10492, "title": "A tax system where all taxpayers pay no tax", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2674,
+    "difficulty": 2,
+    "title": "What is Goods and Services Tax (GST)?",
+    "description": "Identify the broad nature of GST introduced in India.",
+    "hint": "It replaced several indirect taxes with a destination-based tax structure.",
+    "summary": "GST is a destination-based indirect tax on the supply of goods and services in India.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, GST, Indirect Tax, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2674, "id": 10493, "title": "A direct tax on personal wealth only", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2674, "id": 10494, "title": "A tax on agricultural land only", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2674, "id": 10495, "title": "A tax on corporate profits only", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2674, "id": 10496, "title": "A destination-based indirect tax on the supply of goods and services", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2675,
+    "difficulty": 2,
+    "title": "In which year was GST implemented in India?",
+    "description": "Recall the year in which the nationwide GST system came into effect.",
+    "hint": "It was introduced in July.",
+    "summary": "Goods and Services Tax was implemented in India on 1 July 2017.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, GST, Indian Economy, Taxation History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2675, "id": 10497, "title": "2015", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2675, "id": 10498, "title": "2017", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2675, "id": 10499, "title": "2019", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2675, "id": 10500, "title": "2020", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2676,
+    "difficulty": 2,
+    "title": "Which constitutional amendment enabled the introduction of GST in India?",
+    "description": "Identify the constitutional amendment associated with the GST framework.",
+    "hint": "It is the 101st Amendment.",
+    "summary": "The Constitution (One Hundred and First Amendment) Act, 2016 enabled the introduction of GST in India.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, GST, Constitutional Amendment, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2676, "id": 10501, "title": "101st Constitutional Amendment", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2676, "id": 10502, "title": "86th Constitutional Amendment", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2676, "id": 10503, "title": "73rd Constitutional Amendment", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2676, "id": 10504, "title": "44th Constitutional Amendment", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2677,
+    "difficulty": 2,
+    "title": "Which constitutional body recommends GST-related measures in India?",
+    "description": "Identify the body established under Article 279A.",
+    "hint": "It includes representatives of the Union and state governments.",
+    "summary": "The GST Council is a constitutional body established under Article 279A to make recommendations on GST-related matters.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, GST Council, Article 279A, Indian Constitution",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2677, "id": 10505, "title": "Finance Commission", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2677, "id": 10506, "title": "NITI Aayog", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2677, "id": 10507, "title": "GST Council", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2677, "id": 10508, "title": "Election Commission", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2678,
+    "difficulty": 2,
+    "title": "Who chairs the GST Council in India?",
+    "description": "Identify the constitutional position that presides over the GST Council.",
+    "hint": "The office is part of the Union Government.",
+    "summary": "The Union Finance Minister serves as the Chairperson of the GST Council.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, GST Council, Finance Minister, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2678, "id": 10509, "title": "Prime Minister of India", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2678, "id": 10510, "title": "Union Finance Minister", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2678, "id": 10511, "title": "President of India", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2678, "id": 10512, "title": "Governor of the Reserve Bank of India", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2679,
+    "difficulty": 2,
+    "title": "What is the main purpose of public expenditure?",
+    "description": "Identify why governments spend money on public services and development.",
+    "hint": "It supports public welfare and economic development.",
+    "summary": "Public expenditure finances government functions, public services, infrastructure and welfare programmes.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Public Expenditure, Public Welfare, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2679, "id": 10513, "title": "To finance public services and development", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2679, "id": 10514, "title": "To eliminate all private businesses", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2679, "id": 10515, "title": "To stop all economic activity", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2679, "id": 10516, "title": "To prevent the collection of taxes", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2680,
+    "difficulty": 2,
+    "title": "What is public debt?",
+    "description": "Identify the amount owed by the government to its creditors.",
+    "hint": "It arises when the government borrows money.",
+    "summary": "Public debt is the outstanding financial obligation of the government arising from its borrowing activities.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Public Debt, Government Borrowing, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2680, "id": 10517, "title": "Total private household savings", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2680, "id": 10518, "title": "The total value of exports", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2680, "id": 10519, "title": "The outstanding borrowing obligations of the government", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2680, "id": 10520, "title": "The total value of privately owned land", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2681,
+    "difficulty": 2,
+    "title": "What is disinvestment in the context of public finance?",
+    "description": "Identify the process through which the government sells its ownership stake in public sector enterprises.",
+    "hint": "It involves reducing government shareholding.",
+    "summary": "Disinvestment refers to the sale of part or all of the government's equity stake in a public sector enterprise.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Disinvestment, Public Sector Enterprises, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2681, "id": 10521, "title": "Increasing government ownership in every private company", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2681, "id": 10522, "title": "Abolishing all public sector enterprises", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2681, "id": 10523, "title": "Increasing government subsidies", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2681, "id": 10524, "title": "Selling part or all of the government's stake in a public enterprise", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2682,
+    "difficulty": 2,
+    "title": "What is the Finance Commission of India primarily responsible for recommending?",
+    "description": "Identify its role in the distribution of financial resources between the Union and states.",
+    "hint": "It recommends the sharing of tax revenues.",
+    "summary": "The Finance Commission recommends the distribution of tax revenues between the Union and states and principles governing grants-in-aid to states.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Finance Commission, Centre-State Finance, Indian Constitution",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2682, "id": 10525, "title": "Appointment of state governors", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2682, "id": 10526, "title": "Conducting parliamentary elections", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2682, "id": 10527, "title": "Distribution of tax revenues between the Union and states", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2682, "id": 10528, "title": "Regulation of commercial banks", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2683,
+    "difficulty": 2,
+    "title": "Which Article of the Indian Constitution provides for the Finance Commission?",
+    "description": "Recall the constitutional provision establishing the Finance Commission.",
+    "hint": "It is Article 280.",
+    "summary": "Article 280 of the Indian Constitution provides for the constitution of a Finance Commission by the President.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Finance Commission, Article 280, Indian Constitution",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2683, "id": 10529, "title": "Article 280", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2683, "id": 10530, "title": "Article 356", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2683, "id": 10531, "title": "Article 370", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2683, "id": 10532, "title": "Article 324", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2684,
+    "difficulty": 2,
+    "title": "Who appoints the Finance Commission of India?",
+    "description": "Identify the constitutional authority responsible for constituting the Finance Commission.",
+    "hint": "It is the head of the Indian Union.",
+    "summary": "The President of India constitutes the Finance Commission under Article 280 of the Constitution.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Finance Commission, President of India, Constitution",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2684, "id": 10533, "title": "Prime Minister", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2684, "id": 10534, "title": "President of India", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2684, "id": 10535, "title": "Chief Justice of India", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2684, "id": 10536, "title": "Speaker of the Lok Sabha", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2685,
+    "difficulty": 2,
+    "title": "What is tax buoyancy?",
+    "description": "Identify the responsiveness of tax revenue to changes in national income.",
+    "hint": "It compares the percentage change in tax revenue with the percentage change in GDP.",
+    "summary": "Tax buoyancy measures the responsiveness of tax revenue to changes in GDP, including the effects of changes in tax policy and administration.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Tax Buoyancy, Tax Revenue, GDP",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2685, "id": 10537, "title": "The responsiveness of tax revenue to changes in GDP", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2685, "id": 10538, "title": "The rate of population growth", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2685, "id": 10539, "title": "The change in foreign exchange reserves", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2685, "id": 10540, "title": "The rate of agricultural productivity", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2686,
+    "difficulty": 2,
+    "title": "What is tax elasticity?",
+    "description": "Identify the responsiveness of tax revenue to changes in income without discretionary changes in tax policy.",
+    "hint": "It excludes the effect of discretionary tax changes.",
+    "summary": "Tax elasticity measures the responsiveness of tax revenue to changes in income or GDP, holding discretionary changes in tax policy constant.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Tax Elasticity, Tax Revenue, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2686, "id": 10541, "title": "The ability of banks to create deposits", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2686, "id": 10542, "title": "The percentage change in imports", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2686, "id": 10543, "title": "The sensitivity of government expenditure to interest rates", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2686, "id": 10544, "title": "The responsiveness of tax revenue to income changes, excluding discretionary tax changes", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2687,
+    "difficulty": 2,
+    "title": "What are automatic stabilisers in fiscal policy?",
+    "description": "Identify budget mechanisms that help moderate economic fluctuations without new policy decisions.",
+    "hint": "Progressive taxes and unemployment benefits are examples.",
+    "summary": "Automatic stabilisers are built-in fiscal mechanisms, such as progressive taxation and unemployment benefits, that help smooth economic fluctuations without requiring new discretionary action.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Automatic Stabilisers, Economic Stability, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2687, "id": 10545, "title": "Government measures requiring a new law every month", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2687, "id": 10546, "title": "Built-in fiscal mechanisms that moderate economic fluctuations", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2687, "id": 10547, "title": "Measures that permanently stop taxation", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2687, "id": 10548, "title": "Rules that eliminate all government spending", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2688,
+    "difficulty": 2,
+    "title": "Which of the following is an example of an automatic stabiliser?",
+    "description": "Identify a fiscal mechanism that responds automatically to economic conditions.",
+    "hint": "It provides support when people lose their jobs.",
+    "summary": "Unemployment benefits can act as an automatic stabiliser by supporting household income during economic downturns.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Automatic Stabilisers, Unemployment Benefits, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2688, "id": 10549, "title": "A newly announced highway project", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2688, "id": 10550, "title": "A one-time discretionary tax increase", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2688, "id": 10551, "title": "Unemployment benefits", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2688, "id": 10552, "title": "A new trade agreement", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2689,
+    "difficulty": 2,
+    "title": "What is discretionary fiscal policy?",
+    "description": "Identify fiscal measures introduced through deliberate government decisions.",
+    "hint": "It requires an active policy decision rather than an automatic response.",
+    "summary": "Discretionary fiscal policy involves deliberate changes in government spending or taxation to influence economic activity.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Discretionary Fiscal Policy, Government Spending, Taxation",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2689, "id": 10553, "title": "A deliberate change in government spending or taxation", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2689, "id": 10554, "title": "An automatic change in population", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2689, "id": 10555, "title": "A natural change in rainfall", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2689, "id": 10556, "title": "A change in private savings without government action", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2690,
+    "difficulty": 2,
+    "title": "What is the multiplier effect in fiscal policy?",
+    "description": "Identify how an initial change in government spending can produce a larger change in national income.",
+    "hint": "One person's spending can become another person's income.",
+    "summary": "The fiscal multiplier describes how an initial change in government spending or taxation can lead to a larger overall change in national income.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Multiplier Effect, National Income, Economics",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2690, "id": 10557, "title": "The reduction of all economic transactions", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2690, "id": 10558, "title": "The elimination of government expenditure", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2690, "id": 10559, "title": "The direct conversion of taxes into exports", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2690, "id": 10560, "title": "A larger change in national income resulting from an initial fiscal change", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2691,
+    "difficulty": 2,
+    "title": "What is the balanced budget multiplier?",
+    "description": "Identify the theoretical multiplier effect when government expenditure and taxes increase by the same amount.",
+    "hint": "In the simplest Keynesian model, it is equal to one.",
+    "summary": "In the simplest Keynesian model, an equal increase in government spending and lump-sum taxes raises equilibrium income by the same amount, giving a balanced budget multiplier of one.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Balanced Budget Multiplier, Keynesian Economics, Multiplier",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2691, "id": 10561, "title": "Zero", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2691, "id": 10562, "title": "One in the simplest Keynesian model", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2691, "id": 10563, "title": "Five in every economy", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2691, "id": 10564, "title": "Always negative", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2692,
+    "difficulty": 2,
+    "title": "What is crowding out in public finance?",
+    "description": "Identify the possible effect of increased government borrowing on private investment.",
+    "hint": "Government borrowing may put upward pressure on interest rates.",
+    "summary": "Crowding out occurs when government borrowing or spending reduces private investment or spending, often through higher interest rates or competition for resources.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Crowding Out, Government Borrowing, Private Investment",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2692, "id": 10565, "title": "A rise in private investment caused by lower taxes", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2692, "id": 10566, "title": "A fall in government debt due to exports", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2692, "id": 10567, "title": "A reduction in private investment due to government borrowing or spending", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2692, "id": 10568, "title": "An increase in the money supply by the central bank", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2693,
+    "difficulty": 2,
+    "title": "What is the Fiscal Responsibility and Budget Management Act commonly known as?",
+    "description": "Identify the Indian legislation intended to promote fiscal discipline.",
+    "hint": "Its abbreviation is FRBM.",
+    "summary": "The Fiscal Responsibility and Budget Management Act, 2003 is commonly known as the FRBM Act and aims to promote fiscal discipline and transparency.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, FRBM Act, Fiscal Discipline, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2693, "id": 10569, "title": "FRBM Act", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2693, "id": 10570, "title": "RBI Act", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2693, "id": 10571, "title": "Companies Act", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2693, "id": 10572, "title": "Banking Regulation Act", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2694,
+    "difficulty": 2,
+    "title": "In which year was the FRBM Act enacted in India?",
+    "description": "Recall the year in which the Fiscal Responsibility and Budget Management Act was passed.",
+    "hint": "It was enacted in the early 2000s.",
+    "summary": "The Fiscal Responsibility and Budget Management Act was enacted in 2003.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, FRBM Act, Indian Economy, Legislation",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2694, "id": 10573, "title": "1991", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2694, "id": 10574, "title": "2003", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2694, "id": 10575, "title": "2010", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2694, "id": 10576, "title": "2017", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2695,
+    "difficulty": 2,
+    "title": "What is the main objective of the FRBM Act?",
+    "description": "Identify the purpose of legislation dealing with government borrowing and fiscal management.",
+    "hint": "It promotes responsible management of public finances.",
+    "summary": "The FRBM Act seeks to promote fiscal discipline, improve transparency and support prudent management of government finances.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, FRBM Act, Fiscal Discipline, Public Finance",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2695, "id": 10577, "title": "To abolish all direct taxes", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2695, "id": 10578, "title": "To regulate private insurance premiums", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2695, "id": 10579, "title": "To promote fiscal discipline and transparency", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2695, "id": 10580, "title": "To control the prices of every private product", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2696,
+    "difficulty": 2,
+    "title": "What is monetisation of fiscal deficit?",
+    "description": "Identify the financing method involving the creation of money to finance government borrowing.",
+    "hint": "It involves central bank money creation.",
+    "summary": "Monetisation of fiscal deficit refers to financing government deficits through the creation of central bank money, directly or through arrangements that increase reserve money.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Fiscal Deficit, Monetisation, RBI",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2696, "id": 10581, "title": "Financing government expenditure through higher exports", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2696, "id": 10582, "title": "Reducing all government liabilities", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2696, "id": 10583, "title": "Financing a deficit through central bank money creation", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2696, "id": 10584, "title": "Collecting only non-tax revenue", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2697,
+    "difficulty": 2,
+    "title": "What is the main purpose of subsidies in fiscal policy?",
+    "description": "Identify why governments provide financial support for selected goods, services or activities.",
+    "hint": "They can improve affordability and support targeted sectors.",
+    "summary": "Subsidies can reduce the cost of selected goods or services, support vulnerable groups and encourage activities considered socially or economically desirable.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Subsidies, Public Welfare, Government Expenditure",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2697, "id": 10585, "title": "To increase the prices of all essential goods", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2697, "id": 10586, "title": "To eliminate all public services", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2697, "id": 10587, "title": "To prevent all private investment", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2697, "id": 10588, "title": "To make selected goods or services more affordable", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2698,
+    "difficulty": 2,
+    "title": "Which of the following is an example of a capital project funded through fiscal policy?",
+    "description": "Identify a public investment that creates long-term infrastructure.",
+    "hint": "It involves constructing a major transport facility.",
+    "summary": "Building a railway line is capital expenditure because it creates a long-term public infrastructure asset.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Capital Projects, Infrastructure, Public Investment",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2698, "id": 10589, "title": "Payment of routine office electricity bills", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2698, "id": 10590, "title": "Construction of a new railway line", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2698, "id": 10591, "title": "Payment of monthly office salaries", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2698, "id": 10592, "title": "Payment of routine administrative expenses", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2699,
+    "difficulty": 2,
+    "title": "What is the main purpose of fiscal federalism?",
+    "description": "Identify the financial relationship between different levels of government.",
+    "hint": "It concerns the sharing of responsibilities and resources between the Union and states.",
+    "summary": "Fiscal federalism deals with the allocation of taxation powers, expenditure responsibilities and financial resources among different levels of government.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Fiscal Federalism, Centre-State Relations, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2699, "id": 10593, "title": "Regulating only private international companies", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2699, "id": 10594, "title": "Managing only the monetary policy of the central bank", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2699, "id": 10595, "title": "Allocating financial powers and resources among levels of government", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2699, "id": 10596, "title": "Controlling the election process", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2700,
+    "difficulty": 2,
+    "title": "How can increased government infrastructure spending influence economic growth?",
+    "description": "Understand the potential effect of public investment on productivity and employment.",
+    "hint": "Infrastructure can improve transport, connectivity and productive capacity.",
+    "summary": "Infrastructure spending can support short-term demand and employment while improving long-term productivity and productive capacity.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Fiscal Policy, Infrastructure Spending, Economic Growth, Public Investment",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2700, "id": 10597, "title": "It always reduces productive capacity", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2700, "id": 10598, "title": "It automatically eliminates all government debt", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2700, "id": 10599, "title": "It prevents private businesses from operating", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2700, "id": 10600, "title": "It can improve productivity and create employment", "tenantId": 4, "isAnswer": true }
+    ]
+  }
+]
