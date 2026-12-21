@@ -1,0 +1,902 @@
+[
+  {
+    "id": 2551,
+    "difficulty": 2,
+    "title": "Which industry is known as the basic industry because it supplies raw material to many other industries?",
+    "description": "Identify the industry that forms a foundation for several manufacturing sectors.",
+    "hint": "It produces a widely used industrial metal.",
+    "summary": "The iron and steel industry is considered a basic industry because it supplies materials to construction, engineering and manufacturing sectors.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Iron and Steel, Basic Industries, Geography",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2551, "id": 10001, "title": "Iron and steel industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2551, "id": 10002, "title": "Sugar industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2551, "id": 10003, "title": "Paper industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2551, "id": 10004, "title": "Textile industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2552,
+    "difficulty": 2,
+    "title": "Which Indian city is widely known as the Manchester of India?",
+    "description": "Identify the city historically famous for its textile mills.",
+    "hint": "It is located in Gujarat.",
+    "summary": "Ahmedabad is known as the Manchester of India because of its historical importance in cotton textile manufacturing.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Cotton Textile, Ahmedabad, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2552, "id": 10005, "title": "Surat", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2552, "id": 10006, "title": "Ahmedabad", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2552, "id": 10007, "title": "Mumbai", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2552, "id": 10008, "title": "Kanpur", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2553,
+    "difficulty": 2,
+    "title": "Which state is a major producer of jute in India?",
+    "description": "Identify the state that has traditionally dominated India's jute cultivation and processing.",
+    "hint": "Its capital is Kolkata.",
+    "summary": "West Bengal is a major jute-producing state, supported by suitable alluvial soil and humid climatic conditions.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Jute, West Bengal, Agriculture",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2553, "id": 10009, "title": "Punjab", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2553, "id": 10010, "title": "Rajasthan", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2553, "id": 10011, "title": "West Bengal", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2553, "id": 10012, "title": "Haryana", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2554,
+    "difficulty": 2,
+    "title": "Which industry uses bauxite as its principal raw material?",
+    "description": "Identify the industry that extracts a widely used lightweight metal from bauxite.",
+    "hint": "The metal is commonly used in aircraft and electrical equipment.",
+    "summary": "Bauxite is the principal ore used to produce aluminium.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Aluminium, Bauxite, Minerals",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2554, "id": 10013, "title": "Copper industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2554, "id": 10014, "title": "Cement industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2554, "id": 10015, "title": "Glass industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2554, "id": 10016, "title": "Aluminium industry", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2555,
+    "difficulty": 2,
+    "title": "Which Indian state is especially famous for its jute mills along the Hooghly River?",
+    "description": "Identify the state with a long-established jute manufacturing belt.",
+    "hint": "The Hooghly is a distributary of the Ganga.",
+    "summary": "West Bengal has a major concentration of jute mills along the Hooghly River near Kolkata.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Jute Mills, Hooghly River, West Bengal",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2555, "id": 10017, "title": "Bihar", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2555, "id": 10018, "title": "West Bengal", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2555, "id": 10019, "title": "Odisha", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2555, "id": 10020, "title": "Assam", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2556,
+    "difficulty": 2,
+    "title": "Which industry is primarily responsible for producing cement?",
+    "description": "Identify the industry that converts minerals such as limestone into a construction material.",
+    "hint": "Its main product is used to make concrete.",
+    "summary": "The cement industry manufactures cement, an essential binding material used in construction.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Cement, Manufacturing, Construction",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2556, "id": 10021, "title": "Cement industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2556, "id": 10022, "title": "Fertilizer industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2556, "id": 10023, "title": "Paper industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2556, "id": 10024, "title": "Leather industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2557,
+    "difficulty": 2,
+    "title": "Which city is a major centre of India's automobile industry?",
+    "description": "Identify the city in Tamil Nadu known for its automobile manufacturing cluster.",
+    "hint": "It is often called the Detroit of Asia.",
+    "summary": "Chennai is a major automobile manufacturing hub and is often referred to as the Detroit of Asia.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Automobile Industry, Chennai, Tamil Nadu",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2557, "id": 10025, "title": "Jaipur", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2557, "id": 10026, "title": "Lucknow", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2557, "id": 10027, "title": "Chennai", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2557, "id": 10028, "title": "Patna", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2558,
+    "difficulty": 2,
+    "title": "Which raw material is essential for the production of paper?",
+    "description": "Identify the principal fibrous material traditionally used in paper manufacturing.",
+    "hint": "It is obtained from wood and other plant sources.",
+    "summary": "Cellulose fibres, commonly obtained from wood pulp, are the main raw material used in paper production.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Paper Industry, Raw Materials, Manufacturing",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2558, "id": 10029, "title": "Crude oil", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2558, "id": 10030, "title": "Iron ore", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2558, "id": 10031, "title": "Limestone", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2558, "id": 10032, "title": "Wood pulp", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2559,
+    "difficulty": 2,
+    "title": "Which industry converts crude oil into petrol, diesel and other petroleum products?",
+    "description": "Identify the industry that separates and processes crude oil.",
+    "hint": "It operates large processing plants called refineries.",
+    "summary": "The petroleum refining industry processes crude oil into fuels and other petroleum products.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Petroleum Refining, Crude Oil, Energy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2559, "id": 10033, "title": "Petroleum refining industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2559, "id": 10034, "title": "Textile industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2559, "id": 10035, "title": "Ceramic industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2559, "id": 10036, "title": "Food processing industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2560,
+    "difficulty": 2,
+    "title": "Which Indian city is famous for its diamond cutting and polishing industry?",
+    "description": "Identify the Gujarat city that is a major global centre for diamond processing.",
+    "hint": "It is also known for its textile trade.",
+    "summary": "Surat is internationally recognised as a major centre for cutting and polishing diamonds.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Diamond Industry, Surat, Gujarat",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2560, "id": 10037, "title": "Indore", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2560, "id": 10038, "title": "Surat", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2560, "id": 10039, "title": "Bhopal", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2560, "id": 10040, "title": "Nagpur", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2561,
+    "difficulty": 2,
+    "title": "Which industry uses sugarcane as its principal raw material?",
+    "description": "Identify the industry that processes sugarcane to produce crystalline sugar.",
+    "hint": "Its main product is widely used as a sweetener.",
+    "summary": "The sugar industry processes sugarcane or sugar beet to manufacture sugar.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Sugar Industry, Sugarcane, Agriculture",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2561, "id": 10041, "title": "Sugar industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2561, "id": 10042, "title": "Paper industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2561, "id": 10043, "title": "Cement industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2561, "id": 10044, "title": "Steel industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2562,
+    "difficulty": 2,
+    "title": "Which Indian state is a major centre of the sugar industry?",
+    "description": "Identify a state with a large concentration of sugar mills.",
+    "hint": "It is one of India's most populous states.",
+    "summary": "Uttar Pradesh is one of India's leading sugar-producing states and has a large sugar mill network.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Sugar Industry, Uttar Pradesh, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2562, "id": 10045, "title": "Himachal Pradesh", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2562, "id": 10046, "title": "Sikkim", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2562, "id": 10047, "title": "Uttar Pradesh", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2562, "id": 10048, "title": "Goa", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2563,
+    "difficulty": 2,
+    "title": "Which city is home to the headquarters of the Steel Authority of India Limited (SAIL)?",
+    "description": "Identify the city where the public sector steel company's headquarters is located.",
+    "hint": "It is India's national capital.",
+    "summary": "The headquarters of Steel Authority of India Limited is located in New Delhi.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, SAIL, Steel Industry, New Delhi",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2563, "id": 10049, "title": "Bengaluru", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2563, "id": 10050, "title": "Kolkata", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2563, "id": 10051, "title": "Mumbai", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2563, "id": 10052, "title": "New Delhi", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2564,
+    "difficulty": 2,
+    "title": "Which industrial process is used to manufacture steel from iron?",
+    "description": "Identify the process that reduces impurities and adjusts the carbon content of molten iron.",
+    "hint": "A widely used modern method involves blowing oxygen into molten iron.",
+    "summary": "Steelmaking converts iron into steel by controlling carbon content and removing impurities, commonly using basic oxygen or electric furnace processes.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Steelmaking, Iron, Manufacturing Processes",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2564, "id": 10053, "title": "Distillation", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2564, "id": 10054, "title": "Fermentation", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2564, "id": 10055, "title": "Steelmaking", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2564, "id": 10056, "title": "Vulcanisation", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2565,
+    "difficulty": 2,
+    "title": "Which industry is classified as an agro-based industry?",
+    "description": "Identify the industry that primarily uses agricultural produce as its raw material.",
+    "hint": "It processes cotton fibres into yarn and fabric.",
+    "summary": "The cotton textile industry is agro-based because cotton is an agricultural product.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Agro-Based Industries, Cotton Textile, Geography",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2565, "id": 10057, "title": "Iron and steel industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2565, "id": 10058, "title": "Cotton textile industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2565, "id": 10059, "title": "Cement industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2565, "id": 10060, "title": "Aluminium industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2566,
+    "difficulty": 2,
+    "title": "Which city is a major centre of the Indian information technology industry?",
+    "description": "Identify the Karnataka city known for its technology companies and IT parks.",
+    "hint": "It is often called India's Silicon Valley.",
+    "summary": "Bengaluru is a major information technology hub and is widely known as India's Silicon Valley.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Information Technology, Bengaluru, Karnataka",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2566, "id": 10061, "title": "Bengaluru", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2566, "id": 10062, "title": "Ranchi", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2566, "id": 10063, "title": "Agra", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2566, "id": 10064, "title": "Guwahati", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2567,
+    "difficulty": 2,
+    "title": "Which industry is associated with the production of synthetic fibres such as nylon and polyester?",
+    "description": "Identify the industrial sector that manufactures many man-made fibres.",
+    "hint": "It is closely linked to petrochemicals.",
+    "summary": "The petrochemical industry produces feedstocks and materials used to manufacture synthetic fibres such as polyester and nylon.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Petrochemicals, Synthetic Fibres, Manufacturing",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2567, "id": 10065, "title": "Jute industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2567, "id": 10066, "title": "Handloom industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2567, "id": 10067, "title": "Petrochemical industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2567, "id": 10068, "title": "Cottage food industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2568,
+    "difficulty": 2,
+    "title": "Which mineral is the principal raw material for the cement industry?",
+    "description": "Identify the mineral that provides calcium carbonate for cement production.",
+    "hint": "It is also widely used in the manufacture of lime.",
+    "summary": "Limestone is the principal raw material used in the manufacture of cement.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Cement, Limestone, Minerals",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2568, "id": 10069, "title": "Mica", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2568, "id": 10070, "title": "Limestone", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2568, "id": 10071, "title": "Gold", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2568, "id": 10072, "title": "Gypsum", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2569,
+    "difficulty": 2,
+    "title": "Which Indian state is well known for its automobile manufacturing industry around Pune?",
+    "description": "Identify the state that hosts a major automobile and auto-component manufacturing cluster.",
+    "hint": "Its capital is Mumbai.",
+    "summary": "Maharashtra has a major automobile manufacturing cluster centred around Pune and other industrial locations.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Automobile Industry, Maharashtra, Pune",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2569, "id": 10073, "title": "Maharashtra", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2569, "id": 10074, "title": "Assam", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2569, "id": 10075, "title": "Manipur", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2569, "id": 10076, "title": "Meghalaya", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2570,
+    "difficulty": 2,
+    "title": "Which industry manufactures medicines and pharmaceutical formulations?",
+    "description": "Identify the industry involved in producing drugs and medical preparations.",
+    "hint": "It plays an important role in healthcare.",
+    "summary": "The pharmaceutical industry develops and manufactures medicines, vaccines and other healthcare products.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Pharmaceutical Industry, Medicines, Healthcare",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2570, "id": 10077, "title": "Leather industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2570, "id": 10078, "title": "Ceramic industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2570, "id": 10079, "title": "Pharmaceutical industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2570, "id": 10080, "title": "Jute industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2571,
+    "difficulty": 2,
+    "title": "Which city is famous for the woollen textile industry in India?",
+    "description": "Identify the Punjab city with a significant woollen hosiery and textile industry.",
+    "hint": "It is a major industrial city in Punjab.",
+    "summary": "Ludhiana is a major centre for woollen textiles, hosiery and knitwear manufacturing.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Woollen Textile, Ludhiana, Punjab",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2571, "id": 10081, "title": "Kochi", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2571, "id": 10082, "title": "Ludhiana", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2571, "id": 10083, "title": "Mysuru", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2571, "id": 10084, "title": "Gaya", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2572,
+    "difficulty": 2,
+    "title": "Which industry is considered a mineral-based industry?",
+    "description": "Identify the industry that uses minerals as major raw materials.",
+    "hint": "It produces a metal from iron ore.",
+    "summary": "The iron and steel industry is mineral-based because it uses iron ore, coal and other mineral resources.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Mineral-Based Industries, Iron and Steel, Geography",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2572, "id": 10085, "title": "Sugar industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2572, "id": 10086, "title": "Cotton textile industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2572, "id": 10087, "title": "Food processing industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2572, "id": 10088, "title": "Iron and steel industry", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2573,
+    "difficulty": 2,
+    "title": "Which public sector company operates the Visakhapatnam Steel Plant?",
+    "description": "Identify the company associated with the integrated steel plant at Visakhapatnam.",
+    "hint": "Its name includes the term Rashtriya Ispat.",
+    "summary": "Rashtriya Ispat Nigam Limited (RINL) operates the Visakhapatnam Steel Plant.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, RINL, Visakhapatnam Steel Plant, Public Sector",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2573, "id": 10089, "title": "Bharat Heavy Electricals Limited", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2573, "id": 10090, "title": "Coal India Limited", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2573, "id": 10091, "title": "Rashtriya Ispat Nigam Limited", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2573, "id": 10092, "title": "Hindustan Aeronautics Limited", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2574,
+    "difficulty": 2,
+    "title": "Which industry uses hides and skins as its primary raw materials?",
+    "description": "Identify the industry that processes animal hides into leather products.",
+    "hint": "It produces shoes, belts and bags.",
+    "summary": "The leather industry processes hides and skins into leather for footwear, garments and other products.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Leather Industry, Raw Materials, Manufacturing",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2574, "id": 10093, "title": "Leather industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2574, "id": 10094, "title": "Glass industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2574, "id": 10095, "title": "Fertilizer industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2574, "id": 10096, "title": "Cement industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2575,
+    "difficulty": 2,
+    "title": "Which Indian city is an important centre for the leather and footwear industry?",
+    "description": "Identify the Uttar Pradesh city known for its leather manufacturing cluster.",
+    "hint": "It is situated on the banks of the Ganga.",
+    "summary": "Kanpur is a well-known centre of India's leather and footwear industry.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Leather Industry, Kanpur, Uttar Pradesh",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2575, "id": 10097, "title": "Shimla", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2575, "id": 10098, "title": "Kanpur", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2575, "id": 10099, "title": "Shillong", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2575, "id": 10100, "title": "Panaji", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2576,
+    "difficulty": 2,
+    "title": "Which industry is responsible for manufacturing fertilisers used in agriculture?",
+    "description": "Identify the industry that produces nutrient inputs for crop cultivation.",
+    "hint": "Its products include urea and DAP.",
+    "summary": "The fertiliser industry manufactures products such as urea and diammonium phosphate for agricultural use.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Fertilizer Industry, Agriculture, Urea",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2576, "id": 10101, "title": "Fertiliser industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2576, "id": 10102, "title": "Paper industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2576, "id": 10103, "title": "Glass industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2576, "id": 10104, "title": "Shipbuilding industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2577,
+    "difficulty": 2,
+    "title": "Which city is the headquarters of the National Mineral Development Corporation (NMDC)?",
+    "description": "Identify the city where this major Indian mining company's headquarters is located.",
+    "hint": "It is the capital of Telangana.",
+    "summary": "NMDC Limited has its corporate headquarters in Hyderabad.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, NMDC, Mining, Hyderabad",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2577, "id": 10105, "title": "Raipur", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2577, "id": 10106, "title": "Bhubaneswar", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2577, "id": 10107, "title": "Hyderabad", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2577, "id": 10108, "title": "Chandigarh", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2578,
+    "difficulty": 2,
+    "title": "Which industry is involved in the production of glass?",
+    "description": "Identify the industry that commonly uses silica sand as a major raw material.",
+    "hint": "Its products include bottles, windows and containers.",
+    "summary": "The glass industry manufactures glass products using silica sand and other materials.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Glass Industry, Silica, Manufacturing",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2578, "id": 10109, "title": "Glass industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2578, "id": 10110, "title": "Sugar industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2578, "id": 10111, "title": "Jute industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2578, "id": 10112, "title": "Tea industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2579,
+    "difficulty": 2,
+    "title": "Which Indian state is a leading centre of tea production?",
+    "description": "Identify the northeastern state famous for its tea gardens in the Brahmaputra Valley.",
+    "hint": "Its major tea-growing region includes Dibrugarh and Jorhat.",
+    "summary": "Assam is one of India's leading tea-producing states and is especially known for Assam tea.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Tea Industry, Assam, Plantation Industry",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2579, "id": 10113, "title": "Gujarat", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2579, "id": 10114, "title": "Assam", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2579, "id": 10115, "title": "Rajasthan", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2579, "id": 10116, "title": "Haryana", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2580,
+    "difficulty": 2,
+    "title": "Which Indian state is famous for coffee cultivation and processing?",
+    "description": "Identify the state that has major coffee-growing regions such as Kodagu and Chikkamagaluru.",
+    "hint": "It is located in southern India.",
+    "summary": "Karnataka is India's leading coffee-producing state, with important coffee-growing areas in its Western Ghats region.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Coffee Industry, Karnataka, Plantation Crops",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2580, "id": 10117, "title": "Punjab", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2580, "id": 10118, "title": "Bihar", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2580, "id": 10119, "title": "Karnataka", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2580, "id": 10120, "title": "Uttar Pradesh", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2581,
+    "difficulty": 2,
+    "title": "Which industry is involved in the manufacture of ships?",
+    "description": "Identify the industrial sector that builds commercial vessels and naval ships.",
+    "hint": "It is generally located near coastal or navigable-water facilities.",
+    "summary": "The shipbuilding industry constructs ships and other marine vessels.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Shipbuilding, Manufacturing, Marine Industry",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2581, "id": 10121, "title": "Shipbuilding industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2581, "id": 10122, "title": "Paper industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2581, "id": 10123, "title": "Sugar industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2581, "id": 10124, "title": "Silk industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2582,
+    "difficulty": 2,
+    "title": "Which Indian company operates the Cochin Shipyard?",
+    "description": "Identify the public sector company associated with the major shipbuilding facility in Kochi.",
+    "hint": "Its name includes the city of Kochi's former English name.",
+    "summary": "Cochin Shipyard Limited operates the Cochin Shipyard in Kochi, Kerala.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Cochin Shipyard, Shipbuilding, Kerala",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2582, "id": 10125, "title": "Garden Reach Shipbuilders and Engineers", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2582, "id": 10126, "title": "Hindustan Shipyard Limited", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2582, "id": 10127, "title": "Mazagon Dock Shipbuilders Limited", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2582, "id": 10128, "title": "Cochin Shipyard Limited", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2583,
+    "difficulty": 2,
+    "title": "Which city is associated with the Chittaranjan Locomotive Works?",
+    "description": "Identify the West Bengal town known for its railway locomotive manufacturing facility.",
+    "hint": "It is named after the freedom fighter Deshbandhu Chittaranjan Das.",
+    "summary": "Chittaranjan Locomotive Works is located at Chittaranjan in West Bengal.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Locomotive Manufacturing, Chittaranjan, Railways",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2583, "id": 10129, "title": "Chittaranjan", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2583, "id": 10130, "title": "Bhopal", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2583, "id": 10131, "title": "Surat", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2583, "id": 10132, "title": "Mangaluru", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2584,
+    "difficulty": 2,
+    "title": "Which industry is associated with the production of tyres?",
+    "description": "Identify the manufacturing sector that produces rubber tyres for vehicles.",
+    "hint": "Natural and synthetic rubber are important inputs.",
+    "summary": "The rubber industry manufactures tyres and many other rubber-based products.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Rubber Industry, Tyres, Manufacturing",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2584, "id": 10133, "title": "Rubber industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2584, "id": 10134, "title": "Cement industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2584, "id": 10135, "title": "Jute industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2584, "id": 10136, "title": "Fertiliser industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2585,
+    "difficulty": 2,
+    "title": "Which Indian state is a major producer of natural rubber?",
+    "description": "Identify the state that has historically been India's leading natural rubber producer.",
+    "hint": "It is located along the southwestern coast.",
+    "summary": "Kerala has traditionally been India's leading natural rubber-producing state.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Rubber, Kerala, Plantation Industry",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2585, "id": 10137, "title": "Rajasthan", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2585, "id": 10138, "title": "Kerala", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2585, "id": 10139, "title": "Haryana", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2585, "id": 10140, "title": "Punjab", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2586,
+    "difficulty": 2,
+    "title": "Which industry produces pulp and paper from wood and other plant fibres?",
+    "description": "Identify the manufacturing sector that supplies paper for books, packaging and printing.",
+    "hint": "Its products include writing and printing paper.",
+    "summary": "The pulp and paper industry converts plant fibres into pulp and manufactures different types of paper and paperboard.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Pulp and Paper, Manufacturing, Wood Pulp",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2586, "id": 10141, "title": "Paper industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2586, "id": 10142, "title": "Aluminium industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2586, "id": 10143, "title": "Petroleum industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2586, "id": 10144, "title": "Cement industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2587,
+    "difficulty": 2,
+    "title": "Which Indian state has a major concentration of iron and steel plants in the Chota Nagpur Plateau region?",
+    "description": "Identify the state that includes important industrial centres such as Bokaro and Jamshedpur.",
+    "hint": "Its capital is Ranchi.",
+    "summary": "Jharkhand has important iron and steel centres, including Jamshedpur and Bokaro, in the mineral-rich Chota Nagpur region.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Iron and Steel, Jharkhand, Chota Nagpur Plateau",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2587, "id": 10145, "title": "Kerala", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2587, "id": 10146, "title": "Goa", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2587, "id": 10147, "title": "Jharkhand", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2587, "id": 10148, "title": "Himachal Pradesh", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2588,
+    "difficulty": 2,
+    "title": "Which industry is involved in the processing of milk into products such as cheese and butter?",
+    "description": "Identify the sector that processes milk and manufactures dairy products.",
+    "hint": "It is a part of the food processing sector.",
+    "summary": "The dairy industry processes milk into products such as butter, cheese, yoghurt and milk powder.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Dairy Industry, Food Processing, Milk",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2588, "id": 10149, "title": "Dairy industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2588, "id": 10150, "title": "Cement industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2588, "id": 10151, "title": "Steel industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2588, "id": 10152, "title": "Glass industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2589,
+    "difficulty": 2,
+    "title": "Which Indian cooperative is widely associated with the White Revolution?",
+    "description": "Identify the dairy cooperative brand that became a symbol of India's dairy development.",
+    "hint": "Its headquarters are in Anand, Gujarat.",
+    "summary": "Amul became a prominent symbol of India's White Revolution and the cooperative dairy movement.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Amul, White Revolution, Dairy Industry",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2589, "id": 10153, "title": "Nandini", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2589, "id": 10154, "title": "Mother Dairy", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2589, "id": 10155, "title": "Verka", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2589, "id": 10156, "title": "Amul", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2590,
+    "difficulty": 2,
+    "title": "Which industry manufactures electrical equipment such as transformers and generators?",
+    "description": "Identify the industrial sector that produces equipment used in power generation and distribution.",
+    "hint": "It supplies equipment to the electricity sector.",
+    "summary": "The electrical equipment industry manufactures products such as transformers, generators, motors and switchgear.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Electrical Equipment, Manufacturing, Power Sector",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2590, "id": 10157, "title": "Electrical equipment industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2590, "id": 10158, "title": "Jute industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2590, "id": 10159, "title": "Sugar industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2590, "id": 10160, "title": "Tea industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2591,
+    "difficulty": 2,
+    "title": "Which city is the headquarters of Bharat Heavy Electricals Limited (BHEL)?",
+    "description": "Identify the city where the major public sector engineering company's headquarters is located.",
+    "hint": "It is the capital of India.",
+    "summary": "Bharat Heavy Electricals Limited has its corporate headquarters in New Delhi.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, BHEL, Heavy Engineering, New Delhi",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2591, "id": 10161, "title": "Chennai", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2591, "id": 10162, "title": "New Delhi", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2591, "id": 10163, "title": "Kochi", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2591, "id": 10164, "title": "Pune", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2592,
+    "difficulty": 2,
+    "title": "Which industry is associated with the manufacture of ceramic tiles and sanitaryware?",
+    "description": "Identify the industry that uses clay and other minerals to make fired products.",
+    "hint": "Its products are commonly used in homes and buildings.",
+    "summary": "The ceramic industry manufactures products such as tiles, sanitaryware, pottery and technical ceramics.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Ceramic Industry, Tiles, Manufacturing",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2592, "id": 10165, "title": "Ceramic industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2592, "id": 10166, "title": "Petroleum industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2592, "id": 10167, "title": "Sugar industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2592, "id": 10168, "title": "Jute industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2593,
+    "difficulty": 2,
+    "title": "Which Indian state is particularly known for its ceramic and tile manufacturing cluster at Morbi?",
+    "description": "Identify the state that hosts the Morbi ceramic industry cluster.",
+    "hint": "It is located in western India.",
+    "summary": "Gujarat is home to the Morbi ceramic and tile manufacturing cluster.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Ceramics, Morbi, Gujarat",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2593, "id": 10169, "title": "Odisha", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2593, "id": 10170, "title": "Gujarat", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2593, "id": 10171, "title": "Bihar", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2593, "id": 10172, "title": "Assam", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2594,
+    "difficulty": 2,
+    "title": "Which industry uses silk fibre to manufacture silk fabrics?",
+    "description": "Identify the textile sector that processes silk into yarn and fabric.",
+    "hint": "The raw material is obtained from silkworm cocoons.",
+    "summary": "The silk industry processes silk fibres, generally obtained from silkworm cocoons, into yarn and textiles.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Silk Industry, Textiles, Sericulture",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2594, "id": 10173, "title": "Silk industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2594, "id": 10174, "title": "Cement industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2594, "id": 10175, "title": "Steel industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2594, "id": 10176, "title": "Petroleum industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2595,
+    "difficulty": 2,
+    "title": "Which Indian state is especially famous for mulberry silk production?",
+    "description": "Identify the state that has a major sericulture sector and silk-producing regions.",
+    "hint": "Mysuru and Bengaluru are located in this state.",
+    "summary": "Karnataka is a major centre of sericulture and mulberry silk production in India.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Silk, Sericulture, Karnataka",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2595, "id": 10177, "title": "Haryana", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2595, "id": 10178, "title": "Karnataka", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2595, "id": 10179, "title": "Punjab", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2595, "id": 10180, "title": "Goa", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2596,
+    "difficulty": 2,
+    "title": "Which industry manufactures bicycles and their components on a large scale in India?",
+    "description": "Identify the manufacturing sector strongly associated with Ludhiana.",
+    "hint": "Its products are two-wheeled vehicles powered by pedalling.",
+    "summary": "The bicycle manufacturing industry produces bicycles and related components, with Ludhiana being a major Indian manufacturing centre.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Bicycle Industry, Ludhiana, Manufacturing",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2596, "id": 10181, "title": "Shipbuilding industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2596, "id": 10182, "title": "Fertiliser industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2596, "id": 10183, "title": "Bicycle industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2596, "id": 10184, "title": "Cement industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2597,
+    "difficulty": 2,
+    "title": "Which industrial sector is responsible for extracting coal from the earth?",
+    "description": "Identify the sector involved in coal mining and supply.",
+    "hint": "Its main product is an important fossil fuel.",
+    "summary": "The coal mining industry extracts coal, which is used in power generation and several industrial processes.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Coal Mining, Mining Industry, Energy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2597, "id": 10185, "title": "Coal mining industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2597, "id": 10186, "title": "Textile industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2597, "id": 10187, "title": "Dairy industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2597, "id": 10188, "title": "Paper industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2598,
+    "difficulty": 2,
+    "title": "Which Indian state is a major centre for coal mining in the Jharia coalfield?",
+    "description": "Identify the state where the important Jharia coalfield is located.",
+    "hint": "The coalfield is near Dhanbad.",
+    "summary": "The Jharia coalfield is located in Jharkhand and is known for its large reserves of coking coal.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Coal Mining, Jharia Coalfield, Jharkhand",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2598, "id": 10189, "title": "Chhattisgarh", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2598, "id": 10190, "title": "Odisha", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2598, "id": 10191, "title": "West Bengal", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2598, "id": 10192, "title": "Jharkhand", "tenantId": 4, "isAnswer": true }
+    ]
+  },
+  {
+    "id": 2599,
+    "difficulty": 2,
+    "title": "Which industry manufactures computers, semiconductors and electronic components?",
+    "description": "Identify the industrial sector involved in producing electronic hardware.",
+    "hint": "It is closely connected with modern technology and digital devices.",
+    "summary": "The electronics industry manufactures products and components such as computers, semiconductors and communication equipment.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Electronics Industry, Semiconductors, Technology",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2599, "id": 10193, "title": "Electronics industry", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2599, "id": 10194, "title": "Jute industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2599, "id": 10195, "title": "Sugar industry", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2599, "id": 10196, "title": "Leather industry", "tenantId": 4, "isAnswer": false }
+    ]
+  },
+  {
+    "id": 2600,
+    "difficulty": 2,
+    "title": "Which organisation promotes and regulates industrial development in special economic zones in India?",
+    "description": "Identify the government department responsible for the Special Economic Zones framework.",
+    "hint": "It functions under the Ministry of Commerce and Industry.",
+    "summary": "The Department of Commerce under the Ministry of Commerce and Industry administers India's Special Economic Zones policy and framework.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Industries, Special Economic Zones, Department of Commerce, Indian Economy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      { "questionId": 2600, "id": 10197, "title": "Ministry of Agriculture and Farmers Welfare", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2600, "id": 10198, "title": "Ministry of Education", "tenantId": 4, "isAnswer": false },
+      { "questionId": 2600, "id": 10199, "title": "Department of Commerce", "tenantId": 4, "isAnswer": true },
+      { "questionId": 2600, "id": 10200, "title": "Ministry of Culture", "tenantId": 4, "isAnswer": false }
+    ]
+  }
+]
