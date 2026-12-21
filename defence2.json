@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 2551,
+    "difficulty": 2,
+    "title": "Which is the supreme commander of the Indian Armed Forces?",
+    "description": "Identify the constitutional authority who serves as the supreme commander of India's Armed Forces.",
+    "hint": "This is the constitutional head of India.",
+    "summary": "The President of India is the supreme commander of the Indian Armed Forces.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Armed Forces, Constitution, UPSC",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2551,
+        "id": 10001,
+        "title": "Prime Minister",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2551,
+        "id": 10002,
+        "title": "President of India",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2551,
+        "id": 10003,
+        "title": "Defence Minister",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2551,
+        "id": 10004,
+        "title": "Chief of Defence Staff",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2552,
+    "difficulty": 2,
+    "title": "Where is the headquarters of the Indian Army located?",
+    "description": "Identify the city where the headquarters of the Indian Army is situated.",
+    "hint": "It is the national capital of India.",
+    "summary": "The Indian Army headquarters is located in New Delhi.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Army, Headquarters, UPSC",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2552,
+        "id": 10005,
+        "title": "Mumbai",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2552,
+        "id": 10006,
+        "title": "Pune",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2552,
+        "id": 10007,
+        "title": "New Delhi",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2552,
+        "id": 10008,
+        "title": "Chennai",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2553,
+    "difficulty": 2,
+    "title": "Which organisation is responsible for developing defence technology in India?",
+    "description": "Identify the major Indian organisation engaged in defence research and development.",
+    "hint": "Its abbreviation begins with DR.",
+    "summary": "The Defence Research and Development Organisation (DRDO) is responsible for major defence research and development activities in India.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, DRDO, Technology, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2553,
+        "id": 10009,
+        "title": "ISRO",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2553,
+        "id": 10010,
+        "title": "BARC",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2553,
+        "id": 10011,
+        "title": "HAL",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2553,
+        "id": 10012,
+        "title": "DRDO",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  },
+  {
+    "id": 2554,
+    "difficulty": 2,
+    "title": "What is the primary role of the Indian Navy?",
+    "description": "Identify the main responsibility of the Indian Navy.",
+    "hint": "It operates primarily in maritime areas.",
+    "summary": "The Indian Navy is responsible for protecting India's maritime interests and maintaining security at sea.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Navy, Maritime Security, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2554,
+        "id": 10013,
+        "title": "Protecting maritime interests",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2554,
+        "id": 10014,
+        "title": "Managing civil aviation",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2554,
+        "id": 10015,
+        "title": "Conducting space exploration",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2554,
+        "id": 10016,
+        "title": "Maintaining national highways",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2555,
+    "difficulty": 2,
+    "title": "Which is the oldest branch of the Indian Armed Forces?",
+    "description": "Identify the military service with the oldest historical origins among India's three main armed services.",
+    "hint": "Its historical origins are associated with the land forces of British India.",
+    "summary": "The Indian Army is the oldest of India's three main armed services.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Army, Military History, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2555,
+        "id": 10017,
+        "title": "Indian Air Force",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2555,
+        "id": 10018,
+        "title": "Indian Coast Guard",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2555,
+        "id": 10019,
+        "title": "Indian Navy",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2555,
+        "id": 10020,
+        "title": "Indian Army",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  },
+  {
+    "id": 2556,
+    "difficulty": 2,
+    "title": "When was the Indian Air Force established?",
+    "description": "Choose the year in which the Indian Air Force was officially established.",
+    "hint": "It was established during British rule.",
+    "summary": "The Indian Air Force was established on 8 October 1932.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Air Force, History, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2556,
+        "id": 10021,
+        "title": "1947",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2556,
+        "id": 10022,
+        "title": "1932",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2556,
+        "id": 10023,
+        "title": "1950",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2556,
+        "id": 10024,
+        "title": "1962",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2557,
+    "difficulty": 2,
+    "title": "Which day is celebrated as Indian Army Day?",
+    "description": "Identify the annual date on which Indian Army Day is observed.",
+    "hint": "It falls in the middle of January.",
+    "summary": "Indian Army Day is celebrated on 15 January every year.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Army Day, Important Days, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2557,
+        "id": 10025,
+        "title": "26 January",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2557,
+        "id": 10026,
+        "title": "8 October",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2557,
+        "id": 10027,
+        "title": "15 January",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2557,
+        "id": 10028,
+        "title": "4 December",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2558,
+    "difficulty": 2,
+    "title": "Which day is observed as Indian Navy Day?",
+    "description": "Identify the date celebrated annually as Indian Navy Day.",
+    "hint": "It is observed in December.",
+    "summary": "Indian Navy Day is observed on 4 December every year.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Navy Day, Important Days, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2558,
+        "id": 10029,
+        "title": "4 December",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2558,
+        "id": 10030,
+        "title": "15 January",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2558,
+        "id": 10031,
+        "title": "8 October",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2558,
+        "id": 10032,
+        "title": "7 December",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2559,
+    "difficulty": 2,
+    "title": "Which day is celebrated as Indian Air Force Day?",
+    "description": "Identify the annual date of Indian Air Force Day.",
+    "hint": "It is observed in October.",
+    "summary": "Indian Air Force Day is celebrated on 8 October every year.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Air Force Day, Important Days, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2559,
+        "id": 10033,
+        "title": "15 August",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2559,
+        "id": 10034,
+        "title": "8 October",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2559,
+        "id": 10035,
+        "title": "4 December",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2559,
+        "id": 10036,
+        "title": "26 January",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2560,
+    "difficulty": 2,
+    "title": "What is the name of India's first indigenously built aircraft carrier?",
+    "description": "Identify the aircraft carrier built in India and commissioned into the Indian Navy in 2022.",
+    "hint": "Its name begins with the letter V.",
+    "summary": "INS Vikrant is India's first indigenously built aircraft carrier.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Navy, INS Vikrant, Aircraft Carrier",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2560,
+        "id": 10037,
+        "title": "INS Viraat",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2560,
+        "id": 10038,
+        "title": "INS Vikramaditya",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2560,
+        "id": 10039,
+        "title": "INS Vikrant",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2560,
+        "id": 10040,
+        "title": "INS Arihant",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2561,
+    "difficulty": 2,
+    "title": "Which Indian missile is known as a supersonic cruise missile developed jointly with Russia?",
+    "description": "Identify the supersonic cruise missile developed through Indo-Russian collaboration.",
+    "hint": "Its name combines the Brahmaputra and Moskva rivers.",
+    "summary": "BrahMos is a supersonic cruise missile jointly developed by India and Russia.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Missiles, BrahMos, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2561,
+        "id": 10041,
+        "title": "Agni",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2561,
+        "id": 10042,
+        "title": "Prithvi",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2561,
+        "id": 10043,
+        "title": "Akash",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2561,
+        "id": 10044,
+        "title": "BrahMos",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  },
+  {
+    "id": 2562,
+    "difficulty": 2,
+    "title": "Which missile is part of India's Agni series?",
+    "description": "Identify the name that belongs to India's family of ballistic missiles.",
+    "hint": "It is named after a Sanskrit word meaning fire.",
+    "summary": "Agni is India's family of ballistic missiles.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Agni Missile, Ballistic Missiles, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2562,
+        "id": 10045,
+        "title": "Agni",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2562,
+        "id": 10046,
+        "title": "Trishul",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2562,
+        "id": 10047,
+        "title": "Nirbhay",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2562,
+        "id": 10048,
+        "title": "Nag",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2563,
+    "difficulty": 2,
+    "title": "What is the primary role of the Akash missile system?",
+    "description": "Identify the type of defence task performed by India's Akash missile system.",
+    "hint": "It protects areas and installations from aerial threats.",
+    "summary": "Akash is a surface-to-air missile system designed to defend against aerial threats.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Akash Missile, Air Defence, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2563,
+        "id": 10049,
+        "title": "Anti-tank warfare",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2563,
+        "id": 10050,
+        "title": "Air defence",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2563,
+        "id": 10051,
+        "title": "Anti-submarine warfare",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2563,
+        "id": 10052,
+        "title": "Space exploration",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2564,
+    "difficulty": 2,
+    "title": "Which organisation developed the Tejas light combat aircraft?",
+    "description": "Identify the Indian organisation responsible for designing and developing the Tejas aircraft.",
+    "hint": "Its abbreviation has three letters and it is based in Bengaluru.",
+    "summary": "The Aeronautical Development Agency led the design and development of the Tejas aircraft, with HAL as its production partner.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Tejas, Aircraft, ADA, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2564,
+        "id": 10053,
+        "title": "Bharat Electronics Limited",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2564,
+        "id": 10054,
+        "title": "Indian Space Research Organisation",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2564,
+        "id": 10055,
+        "title": "Aeronautical Development Agency",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2564,
+        "id": 10056,
+        "title": "National Aerospace Laboratories",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2565,
+    "difficulty": 2,
+    "title": "Where is the headquarters of DRDO located?",
+    "description": "Choose the city where the headquarters of the Defence Research and Development Organisation is situated.",
+    "hint": "It is located in India's capital.",
+    "summary": "DRDO headquarters is located in New Delhi.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, DRDO, Headquarters, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2565,
+        "id": 10057,
+        "title": "New Delhi",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2565,
+        "id": 10058,
+        "title": "Hyderabad",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2565,
+        "id": 10059,
+        "title": "Bengaluru",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2565,
+        "id": 10060,
+        "title": "Chandigarh",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2566,
+    "difficulty": 2,
+    "title": "Which Indian naval command has its headquarters at Mumbai?",
+    "description": "Identify the naval command headquartered in Mumbai.",
+    "hint": "It is responsible for India's western maritime region.",
+    "summary": "The Western Naval Command has its headquarters in Mumbai.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Navy, Naval Commands, Mumbai",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2566,
+        "id": 10061,
+        "title": "Eastern Naval Command",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2566,
+        "id": 10062,
+        "title": "Southern Naval Command",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2566,
+        "id": 10063,
+        "title": "Western Naval Command",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2566,
+        "id": 10064,
+        "title": "Northern Naval Command",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2567,
+    "difficulty": 2,
+    "title": "Where is the headquarters of the Eastern Naval Command located?",
+    "description": "Identify the city that hosts the headquarters of the Eastern Naval Command.",
+    "hint": "It is a major port city in Andhra Pradesh.",
+    "summary": "The Eastern Naval Command is headquartered in Visakhapatnam.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Navy, Eastern Naval Command, Visakhapatnam",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2567,
+        "id": 10065,
+        "title": "Kochi",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2567,
+        "id": 10066,
+        "title": "Visakhapatnam",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2567,
+        "id": 10067,
+        "title": "Mumbai",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2567,
+        "id": 10068,
+        "title": "Chennai",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2568,
+    "difficulty": 2,
+    "title": "Which Indian Air Force command is headquartered in Shillong?",
+    "description": "Identify the Air Force command whose headquarters is located in Shillong.",
+    "hint": "It is responsible for the eastern region.",
+    "summary": "The Eastern Air Command is headquartered in Shillong, Meghalaya.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Air Force, Commands, Shillong",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2568,
+        "id": 10069,
+        "title": "Western Air Command",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2568,
+        "id": 10070,
+        "title": "Central Air Command",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2568,
+        "id": 10071,
+        "title": "Southern Air Command",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2568,
+        "id": 10072,
+        "title": "Eastern Air Command",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  },
+  {
+    "id": 2569,
+    "difficulty": 2,
+    "title": "What is the main responsibility of the Indian Coast Guard?",
+    "description": "Identify the key maritime duties of the Indian Coast Guard.",
+    "hint": "Its duties include maritime law enforcement and search and rescue.",
+    "summary": "The Indian Coast Guard performs maritime law enforcement, search and rescue, and coastal security functions.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Coast Guard, Maritime Security, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2569,
+        "id": 10073,
+        "title": "Space research",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2569,
+        "id": 10074,
+        "title": "Maritime safety and law enforcement",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2569,
+        "id": 10075,
+        "title": "Border management on land",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2569,
+        "id": 10076,
+        "title": "Railway security",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2570,
+    "difficulty": 2,
+    "title": "Which force is primarily responsible for guarding India's borders with Pakistan and Bangladesh?",
+    "description": "Identify the central armed police force assigned to these international borders.",
+    "hint": "Its abbreviation has three letters and begins with B.",
+    "summary": "The Border Security Force (BSF) guards India's borders with Pakistan and Bangladesh.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, BSF, Border Security, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2570,
+        "id": 10077,
+        "title": "CRPF",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2570,
+        "id": 10078,
+        "title": "CISF",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2570,
+        "id": 10079,
+        "title": "ITBP",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2570,
+        "id": 10080,
+        "title": "BSF",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  },
+  {
+    "id": 2571,
+    "difficulty": 2,
+    "title": "Which force is primarily responsible for guarding India's border with China?",
+    "description": "Identify the force assigned to guarding India's border with China in high-altitude Himalayan regions.",
+    "hint": "Its full name includes the words Indo-Tibetan.",
+    "summary": "The Indo-Tibetan Border Police (ITBP) is primarily deployed along the India-China border.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, ITBP, Border Security, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2571,
+        "id": 10081,
+        "title": "ITBP",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2571,
+        "id": 10082,
+        "title": "BSF",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2571,
+        "id": 10083,
+        "title": "CISF",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2571,
+        "id": 10084,
+        "title": "SSB",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2572,
+    "difficulty": 2,
+    "title": "Which force guards India's borders with Nepal and Bhutan?",
+    "description": "Identify the force responsible for guarding these two international borders.",
+    "hint": "Its abbreviation begins with S.",
+    "summary": "The Sashastra Seema Bal (SSB) guards India's borders with Nepal and Bhutan.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, SSB, Border Security, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2572,
+        "id": 10085,
+        "title": "Assam Rifles",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2572,
+        "id": 10086,
+        "title": "BSF",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2572,
+        "id": 10087,
+        "title": "SSB",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2572,
+        "id": 10088,
+        "title": "ITBP",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2573,
+    "difficulty": 2,
+    "title": "Which force is responsible for protecting important industrial installations and infrastructure in India?",
+    "description": "Identify the central armed police force that provides security to airports, public sector units and other critical installations.",
+    "hint": "Its abbreviation begins with C and ends with F.",
+    "summary": "The Central Industrial Security Force (CISF) protects critical installations and infrastructure.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, CISF, Internal Security, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2573,
+        "id": 10089,
+        "title": "CISF",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2573,
+        "id": 10090,
+        "title": "BSF",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2573,
+        "id": 10091,
+        "title": "ITBP",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2573,
+        "id": 10092,
+        "title": "SSB",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2574,
+    "difficulty": 2,
+    "title": "Which organisation manages India's nuclear weapons programme?",
+    "description": "Identify the organisation responsible for the operational management of India's nuclear arsenal.",
+    "hint": "It is known by a three-letter abbreviation.",
+    "summary": "The Strategic Forces Command manages India's strategic nuclear assets and delivery systems under national command authority.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Strategic Forces Command, Nuclear Doctrine, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2574,
+        "id": 10093,
+        "title": "DRDO",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2574,
+        "id": 10094,
+        "title": "Strategic Forces Command",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2574,
+        "id": 10095,
+        "title": "CISF",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2574,
+        "id": 10096,
+        "title": "Indian Coast Guard",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2575,
+    "difficulty": 2,
+    "title": "Which Indian military operation was launched during the Kargil War in 1999?",
+    "description": "Identify the operation conducted by the Indian Army to clear infiltrators from the Kargil sector.",
+    "hint": "Its name begins with the word Vijay.",
+    "summary": "Operation Vijay was the Indian military operation during the 1999 Kargil War.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Kargil War, Operation Vijay, Military History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2575,
+        "id": 10097,
+        "title": "Operation Meghdoot",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2575,
+        "id": 10098,
+        "title": "Operation Cactus",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2575,
+        "id": 10099,
+        "title": "Operation Vijay",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2575,
+        "id": 10100,
+        "title": "Operation Pawan",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2576,
+    "difficulty": 2,
+    "title": "Which operation was launched by India to secure the Siachen Glacier in 1984?",
+    "description": "Identify the military operation associated with India's deployment in the Siachen Glacier region.",
+    "hint": "Its name is associated with a mountain deity.",
+    "summary": "Operation Meghdoot was launched in 1984 to secure the Siachen Glacier region.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Operation Meghdoot, Siachen, Military History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2576,
+        "id": 10101,
+        "title": "Operation Meghdoot",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2576,
+        "id": 10102,
+        "title": "Operation Vijay",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2576,
+        "id": 10103,
+        "title": "Operation Blue Star",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2576,
+        "id": 10104,
+        "title": "Operation Cactus",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2577,
+    "difficulty": 2,
+    "title": "Which operation was conducted by India in the Maldives in 1988?",
+    "description": "Identify the Indian military operation that helped the Maldivian government counter a coup attempt.",
+    "hint": "Its name refers to a desert plant.",
+    "summary": "Operation Cactus was conducted by India in the Maldives in 1988.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Operation Cactus, Maldives, Military History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2577,
+        "id": 10105,
+        "title": "Operation Pawan",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2577,
+        "id": 10106,
+        "title": "Operation Cactus",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2577,
+        "id": 10107,
+        "title": "Operation Vijay",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2577,
+        "id": 10108,
+        "title": "Operation Meghdoot",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2578,
+    "difficulty": 2,
+    "title": "Which operation was associated with India's military intervention in Sri Lanka in the late 1980s?",
+    "description": "Identify the operation conducted by the Indian Peace Keeping Force in Sri Lanka.",
+    "hint": "Its name begins with P.",
+    "summary": "Operation Pawan was associated with the Indian Peace Keeping Force's operations in Sri Lanka.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Operation Pawan, Sri Lanka, Military History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2578,
+        "id": 10109,
+        "title": "Operation Cactus",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2578,
+        "id": 10110,
+        "title": "Operation Blue Star",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2578,
+        "id": 10111,
+        "title": "Operation Meghdoot",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2578,
+        "id": 10112,
+        "title": "Operation Pawan",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  },
+  {
+    "id": 2579,
+    "difficulty": 2,
+    "title": "Which war led to the creation of Bangladesh in 1971?",
+    "description": "Identify the conflict in which India supported the liberation of East Pakistan, leading to the creation of Bangladesh.",
+    "hint": "It took place in December 1971.",
+    "summary": "The Indo-Pakistani War of 1971 led to the creation of Bangladesh.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indo-Pak War, Bangladesh Liberation War, History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2579,
+        "id": 10113,
+        "title": "Indo-Pakistani War of 1965",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2579,
+        "id": 10114,
+        "title": "Indo-Pakistani War of 1971",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2579,
+        "id": 10115,
+        "title": "Kargil War",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2579,
+        "id": 10116,
+        "title": "Sino-Indian War",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2580,
+    "difficulty": 2,
+    "title": "Which mountain pass is associated with the Siachen Glacier?",
+    "description": "Identify the important pass near the Siachen Glacier that is frequently mentioned in India's high-altitude military history.",
+    "hint": "Its name begins with B.",
+    "summary": "The Siachen Glacier region includes the strategically important Bilafond La and other passes; this question refers to Bilafond La.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Siachen Glacier, Mountain Passes, Geography",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2580,
+        "id": 10117,
+        "title": "Nathu La",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2580,
+        "id": 10118,
+        "title": "Zoji La",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2580,
+        "id": 10119,
+        "title": "Bilafond La",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2580,
+        "id": 10120,
+        "title": "Shipki La",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2581,
+    "difficulty": 2,
+    "title": "Which Indian military academy is located in Dehradun?",
+    "description": "Identify the academy where cadets of the Army, Navy and Air Force undergo joint pre-commission training.",
+    "hint": "Its abbreviation is NDA's counterpart for joint services training after selection.",
+    "summary": "The Indian Military Academy (IMA) is located in Dehradun.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Military Academy, Dehradun, Training",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2581,
+        "id": 10121,
+        "title": "Indian Military Academy",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2581,
+        "id": 10122,
+        "title": "National Defence Academy",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2581,
+        "id": 10123,
+        "title": "Air Force Academy",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2581,
+        "id": 10124,
+        "title": "Indian Naval Academy",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2582,
+    "difficulty": 2,
+    "title": "Where is the National Defence Academy located?",
+    "description": "Identify the location of the joint training academy for future officers of the Indian Armed Forces.",
+    "hint": "It is near Pune in Maharashtra.",
+    "summary": "The National Defence Academy is located at Khadakwasla near Pune, Maharashtra.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, NDA, Military Training, Maharashtra",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2582,
+        "id": 10125,
+        "title": "Dehradun",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2582,
+        "id": 10126,
+        "title": "Khadakwasla",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2582,
+        "id": 10127,
+        "title": "Hyderabad",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2582,
+        "id": 10128,
+        "title": "Chennai",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2583,
+    "difficulty": 2,
+    "title": "Which academy trains officers of the Indian Air Force?",
+    "description": "Identify the academy responsible for training officer cadets of the Indian Air Force.",
+    "hint": "It is located near Hyderabad.",
+    "summary": "The Air Force Academy is located at Dundigal near Hyderabad.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Air Force Academy, Military Training, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2583,
+        "id": 10129,
+        "title": "Indian Naval Academy",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2583,
+        "id": 10130,
+        "title": "Indian Military Academy",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2583,
+        "id": 10131,
+        "title": "Air Force Academy",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2583,
+        "id": 10132,
+        "title": "Officers Training Academy",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2584,
+    "difficulty": 2,
+    "title": "Where is the Indian Naval Academy situated?",
+    "description": "Identify the location of the Indian Naval Academy.",
+    "hint": "It is located in the Kannur district of Kerala.",
+    "summary": "The Indian Naval Academy is located at Ezhimala in Kerala.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Naval Academy, Ezhimala, Kerala",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2584,
+        "id": 10133,
+        "title": "Ezhimala",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2584,
+        "id": 10134,
+        "title": "Khadakwasla",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2584,
+        "id": 10135,
+        "title": "Dundigal",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2584,
+        "id": 10136,
+        "title": "Dehradun",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2585,
+    "difficulty": 2,
+    "title": "What is the motto of the Indian Army?",
+    "description": "Identify the official motto of the Indian Army.",
+    "hint": "It is a Sanskrit phrase expressing honour and duty.",
+    "summary": "The motto of the Indian Army is 'Service Before Self'.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Army, Motto, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2585,
+        "id": 10137,
+        "title": "Touch the Sky with Glory",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2585,
+        "id": 10138,
+        "title": "Service Before Self",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2585,
+        "id": 10139,
+        "title": "May the Lord of the Water be Auspicious unto Us",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2585,
+        "id": 10140,
+        "title": "Victory Through Knowledge",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2586,
+    "difficulty": 2,
+    "title": "What is the motto of the Indian Air Force?",
+    "description": "Identify the motto of the Indian Air Force.",
+    "hint": "It refers to reaching the sky with glory.",
+    "summary": "The motto of the Indian Air Force is 'Touch the Sky with Glory'.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Air Force, Motto, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2586,
+        "id": 10141,
+        "title": "Service Before Self",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2586,
+        "id": 10142,
+        "title": "Victory Through Knowledge",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2586,
+        "id": 10143,
+        "title": "Touch the Sky with Glory",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2586,
+        "id": 10144,
+        "title": "Unity and Discipline",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2587,
+    "difficulty": 2,
+    "title": "What is the motto of the Indian Navy?",
+    "description": "Identify the official motto of the Indian Navy.",
+    "hint": "It is a Sanskrit phrase referring to the lord of the waters.",
+    "summary": "The Indian Navy's motto is 'Sham No Varunah', meaning 'May the Lord of the Water be auspicious unto us'.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Navy, Motto, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2587,
+        "id": 10145,
+        "title": "Sham No Varunah",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2587,
+        "id": 10146,
+        "title": "Service Before Self",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2587,
+        "id": 10147,
+        "title": "Touch the Sky with Glory",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2587,
+        "id": 10148,
+        "title": "Satyameva Jayate",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2588,
+    "difficulty": 2,
+    "title": "Which is India's highest wartime gallantry award?",
+    "description": "Identify the highest Indian military decoration awarded for conspicuous bravery in the presence of the enemy.",
+    "hint": "Its name includes the word Chakra.",
+    "summary": "The Param Vir Chakra is India's highest wartime gallantry award.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Gallantry Awards, Param Vir Chakra, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2588,
+        "id": 10149,
+        "title": "Ashoka Chakra",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2588,
+        "id": 10150,
+        "title": "Maha Vir Chakra",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2588,
+        "id": 10151,
+        "title": "Kirti Chakra",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2588,
+        "id": 10152,
+        "title": "Param Vir Chakra",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  },
+  {
+    "id": 2589,
+    "difficulty": 2,
+    "title": "Which is India's highest peacetime gallantry award?",
+    "description": "Identify the highest Indian gallantry award for bravery away from the battlefield.",
+    "hint": "It is named after Emperor Ashoka.",
+    "summary": "The Ashoka Chakra is India's highest peacetime gallantry award.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Gallantry Awards, Ashoka Chakra, India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2589,
+        "id": 10153,
+        "title": "Ashoka Chakra",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2589,
+        "id": 10154,
+        "title": "Param Vir Chakra",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2589,
+        "id": 10155,
+        "title": "Vir Chakra",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2589,
+        "id": 10156,
+        "title": "Shaurya Chakra",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2590,
+    "difficulty": 2,
+    "title": "Who was the first recipient of the Param Vir Chakra?",
+    "description": "Identify the Indian Army officer who received the first Param Vir Chakra for his actions during the 1947–48 Indo-Pakistani War.",
+    "hint": "He was associated with the defence of Badgam in Kashmir.",
+    "summary": "Major Somnath Sharma was the first recipient of the Param Vir Chakra.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Param Vir Chakra, Somnath Sharma, Military History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2590,
+        "id": 10157,
+        "title": "Captain Vikram Batra",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2590,
+        "id": 10158,
+        "title": "Major Somnath Sharma",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2590,
+        "id": 10159,
+        "title": "Major Shaitan Singh",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2590,
+        "id": 10160,
+        "title": "Captain Manoj Kumar Pandey",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2591,
+    "difficulty": 2,
+    "title": "Who was popularly known as the 'Tiger of Kargil'?",
+    "description": "Identify the Indian Army officer popularly known by this title for his role in the Kargil War.",
+    "hint": "He was awarded the Param Vir Chakra posthumously.",
+    "summary": "Captain Vikram Batra was popularly known as the 'Tiger of Kargil' and was awarded the Param Vir Chakra posthumously.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Kargil War, Vikram Batra, Gallantry Awards",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2591,
+        "id": 10161,
+        "title": "Captain Vikram Batra",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2591,
+        "id": 10162,
+        "title": "Major Somnath Sharma",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2591,
+        "id": 10163,
+        "title": "Captain Manoj Kumar Pandey",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2591,
+        "id": 10164,
+        "title": "Major Shaitan Singh",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2592,
+    "difficulty": 2,
+    "title": "Which Indian Army regiment is associated with the Battle of Rezang La in 1962?",
+    "description": "Identify the battalion that fought the famous battle at Rezang La during the Sino-Indian War.",
+    "hint": "It belonged to the Kumaon Regiment.",
+    "summary": "The 13 Kumaon Battalion fought the Battle of Rezang La in 1962.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Rezang La, Kumaon Regiment, Military History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2592,
+        "id": 10165,
+        "title": "1 Sikh",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2592,
+        "id": 10166,
+        "title": "4 Grenadiers",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2592,
+        "id": 10167,
+        "title": "13 Kumaon",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2592,
+        "id": 10168,
+        "title": "5 Gorkha Rifles",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2593,
+    "difficulty": 2,
+    "title": "Which Indian naval vessel was the first aircraft carrier of the Indian Navy?",
+    "description": "Identify the first aircraft carrier inducted into the Indian Navy in 1961.",
+    "hint": "It was formerly known as HMS Hercules.",
+    "summary": "INS Vikrant, formerly HMS Hercules, became the Indian Navy's first aircraft carrier in 1961.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Indian Navy, Aircraft Carrier, INS Vikrant",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2593,
+        "id": 10169,
+        "title": "INS Vikramaditya",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2593,
+        "id": 10170,
+        "title": "INS Viraat",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2593,
+        "id": 10171,
+        "title": "INS Vikrant",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2593,
+        "id": 10172,
+        "title": "INS Jalashwa",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2594,
+    "difficulty": 2,
+    "title": "Which was India's first nuclear-powered ballistic missile submarine?",
+    "description": "Identify the submarine that marked a major milestone in India's sea-based nuclear deterrent.",
+    "hint": "Its name means 'indestructible' in Sanskrit.",
+    "summary": "INS Arihant is India's first indigenously built nuclear-powered ballistic missile submarine.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, INS Arihant, Submarines, Nuclear Deterrence",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2594,
+        "id": 10173,
+        "title": "INS Chakra",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2594,
+        "id": 10174,
+        "title": "INS Kalvari",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2594,
+        "id": 10175,
+        "title": "INS Sindhughosh",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2594,
+        "id": 10176,
+        "title": "INS Arihant",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  },
+  {
+    "id": 2595,
+    "difficulty": 2,
+    "title": "Which Indian aircraft is known as the 'Flying Coffin' in popular media?",
+    "description": "Identify the fighter aircraft that has historically been associated with this controversial nickname.",
+    "hint": "It was a Soviet-origin aircraft widely operated by the Indian Air Force.",
+    "summary": "The MiG-21 has been popularly referred to as the 'Flying Coffin' in media discussions because of its accident history.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, MiG-21, Indian Air Force, Aircraft",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2595,
+        "id": 10177,
+        "title": "MiG-21",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2595,
+        "id": 10178,
+        "title": "Tejas",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2595,
+        "id": 10179,
+        "title": "Rafale",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2595,
+        "id": 10180,
+        "title": "Mirage 2000",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2596,
+    "difficulty": 2,
+    "title": "Which fighter aircraft was procured by India from France under a major defence deal signed in 2016?",
+    "description": "Identify the multirole fighter aircraft acquired by India under the 2016 agreement with France.",
+    "hint": "It is manufactured by Dassault Aviation.",
+    "summary": "India procured Rafale fighter aircraft from France under the 2016 defence agreement.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Rafale, Indian Air Force, France",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2596,
+        "id": 10181,
+        "title": "Mirage 2000",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2596,
+        "id": 10182,
+        "title": "Rafale",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2596,
+        "id": 10183,
+        "title": "Eurofighter Typhoon",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2596,
+        "id": 10184,
+        "title": "F-16 Fighting Falcon",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2597,
+    "difficulty": 2,
+    "title": "Which Indian helicopter is designed for high-altitude operations?",
+    "description": "Identify the light utility helicopter developed in India for operations in high-altitude areas.",
+    "hint": "Its name is associated with the Himalayas.",
+    "summary": "The HAL Dhruv is an Indian-designed advanced light helicopter used in various roles, including high-altitude operations.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, HAL Dhruv, Helicopters, Indian Aviation",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2597,
+        "id": 10185,
+        "title": "Apache",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2597,
+        "id": 10186,
+        "title": "Chinook",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2597,
+        "id": 10187,
+        "title": "HAL Dhruv",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2597,
+        "id": 10188,
+        "title": "Black Hawk",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2598,
+    "difficulty": 2,
+    "title": "Which Indian defence public sector company manufactures the Tejas aircraft?",
+    "description": "Identify the aerospace company responsible for manufacturing the Tejas light combat aircraft.",
+    "hint": "Its headquarters is in Bengaluru.",
+    "summary": "Hindustan Aeronautics Limited (HAL) manufactures the Tejas aircraft.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, HAL, Tejas, Defence Manufacturing",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2598,
+        "id": 10189,
+        "title": "Bharat Dynamics Limited",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2598,
+        "id": 10190,
+        "title": "Bharat Electronics Limited",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2598,
+        "id": 10191,
+        "title": "Garden Reach Shipbuilders and Engineers",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2598,
+        "id": 10192,
+        "title": "Hindustan Aeronautics Limited",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  },
+  {
+    "id": 2599,
+    "difficulty": 2,
+    "title": "Which company is primarily associated with the production of Akash missile systems?",
+    "description": "Identify the Indian defence company involved in producing Akash missile systems.",
+    "hint": "Its name includes the word Dynamics.",
+    "summary": "Bharat Dynamics Limited is a major production agency for Akash missile systems.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Bharat Dynamics Limited, Akash Missile, Manufacturing",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2599,
+        "id": 10193,
+        "title": "Bharat Electronics Limited",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2599,
+        "id": 10194,
+        "title": "Bharat Dynamics Limited",
+        "tenantId": 4,
+        "isAnswer": true
+      },
+      {
+        "questionId": 2599,
+        "id": 10195,
+        "title": "Hindustan Aeronautics Limited",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2599,
+        "id": 10196,
+        "title": "Mazagon Dock Shipbuilders",
+        "tenantId": 4,
+        "isAnswer": false
+      }
+    ]
+  },
+  {
+    "id": 2600,
+    "difficulty": 2,
+    "title": "Which Indian shipyard is known for building submarines for the Indian Navy?",
+    "description": "Identify the Mumbai-based shipyard associated with the construction of Scorpene-class submarines in India.",
+    "hint": "Its name includes the word Dock.",
+    "summary": "Mazagon Dock Shipbuilders Limited in Mumbai builds submarines, including the Kalvari-class submarines.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Defence, Mazagon Dock, Submarines, Shipbuilding",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {
+        "questionId": 2600,
+        "id": 10197,
+        "title": "Cochin Shipyard Limited",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2600,
+        "id": 10198,
+        "title": "Goa Shipyard Limited",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2600,
+        "id": 10199,
+        "title": "Hindustan Shipyard Limited",
+        "tenantId": 4,
+        "isAnswer": false
+      },
+      {
+        "questionId": 2600,
+        "id": 10200,
+        "title": "Mazagon Dock Shipbuilders Limited",
+        "tenantId": 4,
+        "isAnswer": true
+      }
+    ]
+  }
+]
