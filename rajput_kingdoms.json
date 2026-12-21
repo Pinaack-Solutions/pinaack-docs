@@ -1,0 +1,902 @@
+[
+  {
+    "id": 2601,
+    "difficulty": 2,
+    "title": "Who founded the Guhila dynasty of Mewar?",
+    "description": "Identify the traditional founder associated with the early Guhila dynasty of Mewar.",
+    "hint": "His name begins with B.",
+    "summary": "Bappa Rawal is traditionally regarded as an important early founder of the Guhila ruling line of Mewar.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Mewar, Guhila Dynasty, History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2601, "id": 10201, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2601, "id": 10202, "title": "Bappa Rawal", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2601, "id": 10203, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2601, "id": 10204, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2602,
+    "difficulty": 2,
+    "title": "Which Rajput ruler founded the city of Jaipur?",
+    "description": "Identify the Kachwaha ruler who established Jaipur in 1727.",
+    "hint": "He was a noted ruler and astronomer.",
+    "summary": "Sawai Jai Singh II founded Jaipur in 1727.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Jaipur, Kachwaha Dynasty, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2602, "id": 10205, "title": "Raja Man Singh I", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2602, "id": 10206, "title": "Raja Bharmal", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2602, "id": 10207, "title": "Sawai Jai Singh II", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2602, "id": 10208, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2603,
+    "difficulty": 2,
+    "title": "Which Rajput dynasty ruled the kingdom of Marwar?",
+    "description": "Identify the dynasty historically associated with the kingdom of Marwar, whose capital later became Jodhpur.",
+    "hint": "Its name is associated with Rao Jodha.",
+    "summary": "The Rathore dynasty ruled Marwar, with Jodhpur as its prominent capital.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Marwar, Rathore Dynasty, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2603, "id": 10209, "title": "Chauhan dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2603, "id": 10210, "title": "Sisodia dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2603, "id": 10211, "title": "Paramara dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2603, "id": 10212, "title": "Rathore dynasty", "tenantId": 4, "isAnswer": true}
+    ]
+  },
+  {
+    "id": 2604,
+    "difficulty": 2,
+    "title": "Who founded Jodhpur?",
+    "description": "Identify the Rathore ruler who founded Jodhpur in 1459.",
+    "hint": "He was the son of Rao Ranmal.",
+    "summary": "Rao Jodha founded Jodhpur in 1459 and established Mehrangarh Fort.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Jodhpur, Rao Jodha, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2604, "id": 10213, "title": "Rao Jodha", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2604, "id": 10214, "title": "Rao Bika", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2604, "id": 10215, "title": "Rao Maldeo", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2604, "id": 10216, "title": "Rao Chunda", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2605,
+    "difficulty": 2,
+    "title": "Who founded the city of Bikaner?",
+    "description": "Identify the Rathore prince who established Bikaner in 1488.",
+    "hint": "He was a son of Rao Jodha.",
+    "summary": "Rao Bika founded Bikaner in 1488.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Bikaner, Rathore Dynasty, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2605, "id": 10217, "title": "Rao Maldeo", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2605, "id": 10218, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2605, "id": 10219, "title": "Rao Bika", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2605, "id": 10220, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2606,
+    "difficulty": 2,
+    "title": "Which ruler is credited with building the Vijay Stambha at Chittorgarh?",
+    "description": "Identify the Mewar ruler who commissioned the famous Tower of Victory.",
+    "hint": "He was a 15th-century ruler of Mewar.",
+    "summary": "Rana Kumbha built the Vijay Stambha at Chittorgarh to commemorate his victory over the Malwa Sultanate.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Rana Kumbha, Chittorgarh, Architecture",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2606, "id": 10221, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2606, "id": 10222, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2606, "id": 10223, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2606, "id": 10224, "title": "Bappa Rawal", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2607,
+    "difficulty": 2,
+    "title": "The Battle of Khanwa was fought between whom?",
+    "description": "Identify the two principal rulers who fought the Battle of Khanwa in 1527.",
+    "hint": "One was a Mughal founder and the other was a ruler of Mewar.",
+    "summary": "The Battle of Khanwa was fought between Babur and Rana Sanga in 1527.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Battle of Khanwa, Rana Sanga, Babur",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2607, "id": 10225, "title": "Akbar and Rana Pratap", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2607, "id": 10226, "title": "Humayun and Maldeo Rathore", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2607, "id": 10227, "title": "Babur and Rana Sanga", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2607, "id": 10228, "title": "Sher Shah Suri and Rana Kumbha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2608,
+    "difficulty": 2,
+    "title": "In which year was the Battle of Khanwa fought?",
+    "description": "Choose the year of the important battle between Babur and Rana Sanga.",
+    "hint": "It took place one year after Babur's victory at Panipat.",
+    "summary": "The Battle of Khanwa was fought in 1527.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Battle of Khanwa, Medieval India, History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2608, "id": 10229, "title": "1526", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2608, "id": 10230, "title": "1556", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2608, "id": 10231, "title": "1540", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2608, "id": 10232, "title": "1527", "tenantId": 4, "isAnswer": true}
+    ]
+  },
+  {
+    "id": 2609,
+    "difficulty": 2,
+    "title": "Who was the famous ruler of Mewar who fought the Battle of Haldighati?",
+    "description": "Identify the Rajput ruler who resisted Mughal forces in the Battle of Haldighati in 1576.",
+    "hint": "His horse was named Chetak.",
+    "summary": "Maharana Pratap of Mewar fought the Battle of Haldighati in 1576.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Maharana Pratap, Haldighati, Mewar",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2609, "id": 10233, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2609, "id": 10234, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2609, "id": 10235, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2609, "id": 10236, "title": "Udai Singh II", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2610,
+    "difficulty": 2,
+    "title": "In which year was the Battle of Haldighati fought?",
+    "description": "Identify the year of the battle between Maharana Pratap and the Mughal forces led by Man Singh I.",
+    "hint": "It occurred during Akbar's reign.",
+    "summary": "The Battle of Haldighati was fought in 1576.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Haldighati, Maharana Pratap, History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2610, "id": 10237, "title": "1568", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2610, "id": 10238, "title": "1527", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2610, "id": 10239, "title": "1576", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2610, "id": 10240, "title": "1582", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2611,
+    "difficulty": 2,
+    "title": "What was the name of Maharana Pratap's famous horse?",
+    "description": "Identify the horse remembered in accounts and traditions of Maharana Pratap.",
+    "hint": "Its name begins with C.",
+    "summary": "Chetak is the famous horse associated with Maharana Pratap.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Maharana Pratap, Chetak, Mewar",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2611, "id": 10241, "title": "Chetak", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2611, "id": 10242, "title": "Badal", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2611, "id": 10243, "title": "Arjun", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2611, "id": 10244, "title": "Rana", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2612,
+    "difficulty": 2,
+    "title": "Which ruler founded Udaipur?",
+    "description": "Identify the Mewar ruler who founded Udaipur in 1559.",
+    "hint": "He was the father of Maharana Pratap.",
+    "summary": "Maharana Udai Singh II founded Udaipur in 1559.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Udaipur, Udai Singh II, Mewar",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2612, "id": 10245, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2612, "id": 10246, "title": "Bappa Rawal", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2612, "id": 10247, "title": "Maharana Udai Singh II", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2612, "id": 10248, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2613,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the construction of Kumbhalgarh Fort?",
+    "description": "Identify the Mewar ruler who developed the famous Kumbhalgarh Fort in the 15th century.",
+    "hint": "He also built the Vijay Stambha.",
+    "summary": "Rana Kumbha is associated with the construction of Kumbhalgarh Fort.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Kumbhalgarh, Rana Kumbha, Forts",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2613, "id": 10249, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2613, "id": 10250, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2613, "id": 10251, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2613, "id": 10252, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2614,
+    "difficulty": 2,
+    "title": "Which Rajput ruler was defeated by Alauddin Khalji during the siege of Chittorgarh in 1303?",
+    "description": "Identify the ruler of Mewar who defended Chittorgarh against Alauddin Khalji.",
+    "hint": "His name is associated with the Rawal title.",
+    "summary": "Rawal Ratan Singh was the ruler of Chittorgarh during Alauddin Khalji's siege in 1303.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Chittorgarh, Alauddin Khalji, Medieval History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2614, "id": 10253, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2614, "id": 10254, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2614, "id": 10255, "title": "Rawal Ratan Singh", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2614, "id": 10256, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2615,
+    "difficulty": 2,
+    "title": "Which dynasty ruled the kingdom of Amber before the establishment of Jaipur?",
+    "description": "Identify the Rajput dynasty whose rulers governed Amber and later founded Jaipur.",
+    "hint": "Raja Man Singh I belonged to this dynasty.",
+    "summary": "The Kachwaha dynasty ruled Amber and later established the kingdom centred on Jaipur.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Amber, Kachwaha Dynasty, Jaipur",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2615, "id": 10257, "title": "Rathore dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2615, "id": 10258, "title": "Chauhan dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2615, "id": 10259, "title": "Sisodia dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2615, "id": 10260, "title": "Kachwaha dynasty", "tenantId": 4, "isAnswer": true}
+    ]
+  },
+  {
+    "id": 2616,
+    "difficulty": 2,
+    "title": "Who was the famous Kachwaha general in Akbar's court?",
+    "description": "Identify the Rajput ruler and military commander who served as a leading general under Akbar.",
+    "hint": "He was associated with Amber and the conquest of eastern India.",
+    "summary": "Raja Man Singh I of Amber was a prominent general in Akbar's court.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Raja Man Singh, Akbar, Kachwaha Dynasty",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2616, "id": 10261, "title": "Raja Man Singh I", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2616, "id": 10262, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2616, "id": 10263, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2616, "id": 10264, "title": "Rao Bika", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2617,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the Battle of Sammel in 1544?",
+    "description": "Identify the ruler of Marwar who fought Sher Shah Suri at the Battle of Sammel.",
+    "hint": "He was a Rathore ruler known for his resistance to Sher Shah.",
+    "summary": "Rao Maldeo Rathore fought Sher Shah Suri at the Battle of Sammel in 1544.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Marwar, Rao Maldeo, Battle of Sammel",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2617, "id": 10265, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2617, "id": 10266, "title": "Rao Bika", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2617, "id": 10267, "title": "Rao Maldeo", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2617, "id": 10268, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2618,
+    "difficulty": 2,
+    "title": "Who wrote the historical work Prithviraj Raso?",
+    "description": "Identify the poet traditionally credited with composing Prithviraj Raso.",
+    "hint": "He was traditionally regarded as a court poet of Prithviraj Chauhan.",
+    "summary": "Chand Bardai is traditionally credited with composing Prithviraj Raso.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Prithviraj Raso, Chand Bardai, Literature",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2618, "id": 10269, "title": "Kalhana", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2618, "id": 10270, "title": "Chand Bardai", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2618, "id": 10271, "title": "Banabhatta", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2618, "id": 10272, "title": "Amir Khusrau", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2619,
+    "difficulty": 2,
+    "title": "Who was the ruler of Ajmer and Delhi defeated by Muhammad Ghori in the Second Battle of Tarain?",
+    "description": "Identify the Chauhan ruler defeated in 1192.",
+    "hint": "He is one of the most famous Rajput rulers in medieval Indian history.",
+    "summary": "Prithviraj Chauhan was defeated by Muhammad Ghori in the Second Battle of Tarain in 1192.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Prithviraj Chauhan, Tarain, Chauhan Dynasty",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2619, "id": 10273, "title": "Jayachandra", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2619, "id": 10274, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2619, "id": 10275, "title": "Prithviraj Chauhan", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2619, "id": 10276, "title": "Rao Maldeo", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2620,
+    "difficulty": 2,
+    "title": "In which year was the Second Battle of Tarain fought?",
+    "description": "Identify the year in which Muhammad Ghori defeated Prithviraj Chauhan.",
+    "hint": "It was fought in the late 12th century.",
+    "summary": "The Second Battle of Tarain was fought in 1192.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Battle of Tarain, Medieval India, History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2620, "id": 10277, "title": "1191", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2620, "id": 10278, "title": "1206", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2620, "id": 10279, "title": "1527", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2620, "id": 10280, "title": "1192", "tenantId": 4, "isAnswer": true}
+    ]
+  },
+  {
+    "id": 2621,
+    "difficulty": 2,
+    "title": "Which Rajput dynasty ruled the region of Bundi?",
+    "description": "Identify the Rajput clan associated with the historic kingdom of Bundi in Rajasthan.",
+    "hint": "The clan name begins with H.",
+    "summary": "The Hada Chauhans ruled Bundi and also established the neighbouring kingdom of Kota.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Bundi, Hada Chauhan, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2621, "id": 10281, "title": "Hada Chauhan", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2621, "id": 10282, "title": "Rathore", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2621, "id": 10283, "title": "Kachwaha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2621, "id": 10284, "title": "Sisodia", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2622,
+    "difficulty": 2,
+    "title": "Which Rajput ruler established the kingdom of Kota as a separate state?",
+    "description": "Identify the ruler associated with the separation of Kota from Bundi in the 17th century.",
+    "hint": "He was a Hada Chauhan ruler.",
+    "summary": "Rao Madho Singh is generally credited with establishing Kota as a separate state in 1631.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Kota, Bundi, Hada Chauhan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2622, "id": 10285, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2622, "id": 10286, "title": "Rao Madho Singh", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2622, "id": 10287, "title": "Sawai Jai Singh II", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2622, "id": 10288, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2623,
+    "difficulty": 2,
+    "title": "Which Rajput dynasty ruled the kingdom of Jaisalmer?",
+    "description": "Identify the dynasty founded by Rawal Jaisal and associated with Jaisalmer.",
+    "hint": "The dynasty is named after the founder of Jaisalmer.",
+    "summary": "The Bhati dynasty ruled Jaisalmer and was founded in the region by Rawal Jaisal.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Jaisalmer, Bhati Dynasty, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2623, "id": 10289, "title": "Bhati dynasty", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2623, "id": 10290, "title": "Rathore dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2623, "id": 10291, "title": "Chauhan dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2623, "id": 10292, "title": "Kachwaha dynasty", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2624,
+    "difficulty": 2,
+    "title": "Who founded Jaisalmer?",
+    "description": "Identify the Bhati Rajput ruler who founded Jaisalmer in 1156.",
+    "hint": "The city is named after him.",
+    "summary": "Rawal Jaisal founded Jaisalmer in 1156.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Jaisalmer, Rawal Jaisal, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2624, "id": 10293, "title": "Rao Bika", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2624, "id": 10294, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2624, "id": 10295, "title": "Rawal Jaisal", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2624, "id": 10296, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2625,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the construction of the fort at Chittorgarh known as Kumbhalgarh?",
+    "description": "Identify the Mewar ruler whose name is associated with the famous hill fort.",
+    "hint": "The fort shares its name with this ruler.",
+    "summary": "Rana Kumbha is associated with the construction of Kumbhalgarh Fort.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Kumbhalgarh Fort, Rana Kumbha, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2625, "id": 10297, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2625, "id": 10298, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2625, "id": 10299, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2625, "id": 10300, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2626,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is known for his victory over the Sultan of Malwa in the 15th century?",
+    "description": "Identify the Mewar ruler who defeated Mahmud Khalji of Malwa in important campaigns.",
+    "hint": "He was also associated with the Vijay Stambha.",
+    "summary": "Rana Kumbha won important victories against the Malwa Sultanate during the 15th century.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Rana Kumbha, Malwa Sultanate, Medieval History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2626, "id": 10301, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2626, "id": 10302, "title": "Prithviraj Chauhan", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2626, "id": 10303, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2626, "id": 10304, "title": "Raja Man Singh I", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2627,
+    "difficulty": 2,
+    "title": "Which Rajput ruler was popularly known as the Hindu Suratrana?",
+    "description": "Identify the Mewar ruler who received this title in historical traditions.",
+    "hint": "He was a prominent ruler of the 15th century.",
+    "summary": "Rana Kumbha is associated with the title Hindu Suratrana in historical accounts.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Rana Kumbha, Mewar, Titles",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2627, "id": 10305, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2627, "id": 10306, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2627, "id": 10307, "title": "Rao Maldeo", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2627, "id": 10308, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": true}
+    ]
+  },
+  {
+    "id": 2628,
+    "difficulty": 2,
+    "title": "Which Rajput ruler fought against Babur in the Battle of Khanwa?",
+    "description": "Identify the Mewar ruler who led a confederacy of Rajput and other forces against Babur.",
+    "hint": "He was the grandfather of Udai Singh II.",
+    "summary": "Rana Sanga led the forces opposing Babur at the Battle of Khanwa in 1527.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Rana Sanga, Battle of Khanwa, Mewar",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2628, "id": 10309, "title": "Rana Sanga", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2628, "id": 10310, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2628, "id": 10311, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2628, "id": 10312, "title": "Bappa Rawal", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2629,
+    "difficulty": 2,
+    "title": "Which Rajput kingdom had its capital at Chittorgarh?",
+    "description": "Identify the Rajput kingdom whose historic political centre was Chittorgarh.",
+    "hint": "It was ruled by the Sisodia branch of the Guhila dynasty.",
+    "summary": "Mewar had Chittorgarh as one of its principal historic capitals.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Mewar, Chittorgarh, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2629, "id": 10313, "title": "Marwar", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2629, "id": 10314, "title": "Mewar", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2629, "id": 10315, "title": "Amber", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2629, "id": 10316, "title": "Jaisalmer", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2630,
+    "difficulty": 2,
+    "title": "Which Rajput dynasty ruled the region of Ajmer during the time of Prithviraj Chauhan?",
+    "description": "Identify the dynasty to which Prithviraj Chauhan belonged.",
+    "hint": "It is also known as the Chahamana dynasty.",
+    "summary": "The Chauhan or Chahamana dynasty ruled Ajmer during Prithviraj Chauhan's time.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Chauhan Dynasty, Ajmer, Prithviraj Chauhan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2630, "id": 10317, "title": "Chauhan dynasty", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2630, "id": 10318, "title": "Paramara dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2630, "id": 10319, "title": "Rathore dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2630, "id": 10320, "title": "Chandela dynasty", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2631,
+    "difficulty": 2,
+    "title": "Which Rajput dynasty ruled the Malwa region from its capital at Dhar?",
+    "description": "Identify the dynasty associated with the medieval kingdom of Malwa and the city of Dhar.",
+    "hint": "King Bhoja belonged to this dynasty.",
+    "summary": "The Paramara dynasty ruled much of Malwa, with Dhar as an important centre.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Paramara Dynasty, Malwa, Dhar",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2631, "id": 10321, "title": "Chauhan dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2631, "id": 10322, "title": "Paramara dynasty", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2631, "id": 10323, "title": "Rathore dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2631, "id": 10324, "title": "Gahadavala dynasty", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2632,
+    "difficulty": 2,
+    "title": "Who was the famous Paramara ruler of Malwa known as Raja Bhoja?",
+    "description": "Identify the scholar-king associated with Dhar and the Paramara dynasty.",
+    "hint": "His name is also associated with Bhojpur.",
+    "summary": "Raja Bhoja was a prominent Paramara ruler of Malwa, known for his patronage of learning and literature.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Raja Bhoja, Paramara Dynasty, Malwa",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2632, "id": 10325, "title": "Bhoja", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2632, "id": 10326, "title": "Munja", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2632, "id": 10327, "title": "Mahendrapala", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2632, "id": 10328, "title": "Jayachandra", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2633,
+    "difficulty": 2,
+    "title": "Which Rajput dynasty built the famous temples at Khajuraho?",
+    "description": "Identify the dynasty that constructed the group of temples at Khajuraho in present-day Madhya Pradesh.",
+    "hint": "Its rulers were also known as the Chandratreyas.",
+    "summary": "The Chandela dynasty built the famous temples at Khajuraho.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Chandela Dynasty, Khajuraho, Temple Architecture",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2633, "id": 10329, "title": "Chandela dynasty", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2633, "id": 10330, "title": "Paramara dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2633, "id": 10331, "title": "Chauhan dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2633, "id": 10332, "title": "Rathore dynasty", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2634,
+    "difficulty": 2,
+    "title": "Which Chandela ruler is associated with the defence of Kalinjar against Mahmud of Ghazni?",
+    "description": "Identify the Chandela ruler who confronted Mahmud of Ghazni during his campaign against Kalinjar.",
+    "hint": "His name begins with V.",
+    "summary": "Vidyadhara was a prominent Chandela ruler associated with the defence of Kalinjar against Mahmud of Ghazni.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Chandela Dynasty, Kalinjar, Vidyadhara",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2634, "id": 10333, "title": "Dhanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2634, "id": 10334, "title": "Yashovarman", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2634, "id": 10335, "title": "Vidyadhara", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2634, "id": 10336, "title": "Paramardi", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2635,
+    "difficulty": 2,
+    "title": "Which Rajput dynasty ruled Kannauj during the 12th century?",
+    "description": "Identify the dynasty associated with King Jayachandra of Kannauj.",
+    "hint": "Its name begins with G.",
+    "summary": "The Gahadavala dynasty ruled Kannauj during the 11th and 12th centuries.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Gahadavala Dynasty, Kannauj, Medieval India",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2635, "id": 10337, "title": "Gahadavala dynasty", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2635, "id": 10338, "title": "Chandela dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2635, "id": 10339, "title": "Paramara dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2635, "id": 10340, "title": "Chauhan dynasty", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2636,
+    "difficulty": 2,
+    "title": "Who was the last prominent ruler of the Gahadavala dynasty of Kannauj?",
+    "description": "Identify the Gahadavala ruler who fought Muhammad Ghori's forces.",
+    "hint": "He was associated with the Battle of Chandawar.",
+    "summary": "Jayachandra was the prominent Gahadavala ruler defeated by Muhammad Ghori's forces at the Battle of Chandawar in 1194.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Jayachandra, Gahadavala Dynasty, Chandawar",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2636, "id": 10341, "title": "Govindachandra", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2636, "id": 10342, "title": "Vijayachandra", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2636, "id": 10343, "title": "Jayachandra", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2636, "id": 10344, "title": "Chandradeva", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2637,
+    "difficulty": 2,
+    "title": "Which Rajput dynasty ruled Gujarat before the establishment of the Gujarat Sultanate?",
+    "description": "Identify the dynasty associated with the Solanki rulers of Gujarat.",
+    "hint": "It is also known as the Chaulukya dynasty.",
+    "summary": "The Solanki or Chaulukya dynasty was a major Rajput ruling house of Gujarat.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Solanki Dynasty, Gujarat, Chaulukya",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2637, "id": 10345, "title": "Chandela dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2637, "id": 10346, "title": "Solanki dynasty", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2637, "id": 10347, "title": "Rathore dynasty", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2637, "id": 10348, "title": "Gahadavala dynasty", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2638,
+    "difficulty": 2,
+    "title": "Which Solanki ruler is associated with the construction of the Modhera Sun Temple?",
+    "description": "Identify the Gujarat ruler during whose reign the famous Sun Temple at Modhera was built.",
+    "hint": "He was also known as Bhima I.",
+    "summary": "The Modhera Sun Temple was built during the reign of Bhima I of the Chaulukya or Solanki dynasty.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Solanki Dynasty, Modhera Sun Temple, Gujarat",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2638, "id": 10349, "title": "Kumarapala", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2638, "id": 10350, "title": "Siddharaja Jayasimha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2638, "id": 10351, "title": "Bhima I", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2638, "id": 10352, "title": "Mularaja I", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2639,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the construction of the Dilwara Jain temples?",
+    "description": "Identify the rulers and ministers associated with the patronage of the famous Jain temples at Mount Abu.",
+    "hint": "Vimal Shah commissioned the earliest major temple there during the reign of a Solanki ruler.",
+    "summary": "The Dilwara temples were built through the patronage of figures such as Vimal Shah and Tejpal, during the period of Solanki and related regional rule.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Dilwara Temples, Jain Architecture, Mount Abu",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2639, "id": 10353, "title": "Vimal Shah", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2639, "id": 10354, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2639, "id": 10355, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2639, "id": 10356, "title": "Raja Man Singh", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2640,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the title 'Maharana' of Mewar?",
+    "description": "Identify the title traditionally used by the rulers of the Mewar kingdom.",
+    "hint": "It is a royal title used by the Sisodia rulers.",
+    "summary": "Maharana was the traditional title used by prominent rulers of Mewar, including Maharana Pratap.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Mewar, Maharana, Titles",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2640, "id": 10357, "title": "Nawab", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2640, "id": 10358, "title": "Maharana", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2640, "id": 10359, "title": "Peshwa", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2640, "id": 10360, "title": "Sultan", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2641,
+    "difficulty": 2,
+    "title": "Which fort was the principal stronghold of the Rathore rulers of Marwar?",
+    "description": "Identify the famous fort overlooking Jodhpur that served as a major seat of Rathore power.",
+    "hint": "It was founded by Rao Jodha.",
+    "summary": "Mehrangarh Fort was founded by Rao Jodha and became a major stronghold of the Rathores of Marwar.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Mehrangarh Fort, Marwar, Rathore Dynasty",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2641, "id": 10361, "title": "Mehrangarh Fort", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2641, "id": 10362, "title": "Amber Fort", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2641, "id": 10363, "title": "Gwalior Fort", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2641, "id": 10364, "title": "Chittorgarh Fort", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2642,
+    "difficulty": 2,
+    "title": "Which Rajput ruler established the city of Jaisalmer in the 12th century?",
+    "description": "Identify the Bhati ruler who established the fortified city in the Thar Desert.",
+    "hint": "He founded the city in 1156.",
+    "summary": "Rawal Jaisal established Jaisalmer in 1156.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Jaisalmer, Bhati Dynasty, Medieval Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2642, "id": 10365, "title": "Rao Bika", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2642, "id": 10366, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2642, "id": 10367, "title": "Rawal Jaisal", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2642, "id": 10368, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2643,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the Battle of Gagron in 1519?",
+    "description": "Identify the Mewar ruler who defeated Mahmud Khalji II of Malwa in the Battle of Gagron.",
+    "hint": "He was a prominent ruler of Mewar before Maharana Pratap.",
+    "summary": "Rana Sanga defeated the Malwa Sultanate at the Battle of Gagron in 1519.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Rana Sanga, Battle of Gagron, Mewar",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2643, "id": 10369, "title": "Rana Sanga", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2643, "id": 10370, "title": "Rao Maldeo", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2643, "id": 10371, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2643, "id": 10372, "title": "Raja Man Singh", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2644,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the establishment of the city of Ajmer?",
+    "description": "Identify the Chauhan ruler traditionally credited with founding Ajmer.",
+    "hint": "He was an early ruler of the Chauhan dynasty.",
+    "summary": "Ajmer is traditionally credited to Ajayaraja II of the Chauhan dynasty.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Ajmer, Ajayaraja II, Chauhan Dynasty",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2644, "id": 10373, "title": "Prithviraj Chauhan", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2644, "id": 10374, "title": "Ajayaraja II", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2644, "id": 10375, "title": "Vigraharaja IV", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2644, "id": 10376, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2645,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the construction of the Taragarh Fort at Ajmer?",
+    "description": "Identify the Chauhan ruler traditionally associated with the construction of the fort overlooking Ajmer.",
+    "hint": "He was also known as Ajayaraja.",
+    "summary": "Taragarh Fort at Ajmer is traditionally associated with Ajayaraja II.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Taragarh Fort, Ajmer, Chauhan Dynasty",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2645, "id": 10377, "title": "Ajayaraja II", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2645, "id": 10378, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2645, "id": 10379, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2645, "id": 10380, "title": "Rao Bika", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2646,
+    "difficulty": 2,
+    "title": "Which Rajput kingdom was ruled by the Hada Chauhans?",
+    "description": "Identify the pair of kingdoms in southeastern Rajasthan associated with the Hada Chauhan clan.",
+    "hint": "Both are located in the Hadoti region.",
+    "summary": "Bundi and Kota were important kingdoms ruled by the Hada Chauhans.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Hada Chauhan, Bundi, Kota",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2646, "id": 10381, "title": "Mewar and Marwar", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2646, "id": 10382, "title": "Jaipur and Jaisalmer", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2646, "id": 10383, "title": "Bundi and Kota", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2646, "id": 10384, "title": "Bikaner and Jodhpur", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2647,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the construction of the Jantar Mantar observatory in Jaipur?",
+    "description": "Identify the ruler who established the astronomical observatory in Jaipur.",
+    "hint": "He also founded Jaipur city.",
+    "summary": "Sawai Jai Singh II built the Jantar Mantar observatory in Jaipur.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Jantar Mantar, Sawai Jai Singh II, Astronomy",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2647, "id": 10385, "title": "Sawai Jai Singh II", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2647, "id": 10386, "title": "Raja Man Singh I", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2647, "id": 10387, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2647, "id": 10388, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2648,
+    "difficulty": 2,
+    "title": "Which Rajput ruler established the city of Bharatpur?",
+    "description": "Identify the Jat ruler who founded Bharatpur as a fortified political centre.",
+    "hint": "He belonged to the Sinsinwar clan.",
+    "summary": "Maharaja Suraj Mal was a prominent ruler who established and expanded Bharatpur as a major Jat state.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Bharatpur, Suraj Mal, Rajasthan History",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2648, "id": 10389, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2648, "id": 10390, "title": "Maharaja Suraj Mal", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2648, "id": 10391, "title": "Sawai Jai Singh II", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2648, "id": 10392, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2649,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the foundation of the city of Alwar?",
+    "description": "Identify the ruler who established the princely state of Alwar in the 18th century.",
+    "hint": "He was a Kachwaha Rajput ruler.",
+    "summary": "Rao Raja Pratap Singh founded the Alwar state in 1775.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Alwar, Pratap Singh, Rajasthan",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2649, "id": 10393, "title": "Rao Raja Pratap Singh", "tenantId": 4, "isAnswer": true},
+      {"questionId": 2649, "id": 10394, "title": "Rao Jodha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2649, "id": 10395, "title": "Rao Bika", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2649, "id": 10396, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": false}
+    ]
+  },
+  {
+    "id": 2650,
+    "difficulty": 2,
+    "title": "Which Rajput ruler is associated with the defence of Chittorgarh against Akbar in 1567–68?",
+    "description": "Identify the Mewar ruler who was in power when Akbar besieged Chittorgarh.",
+    "hint": "He later founded Udaipur.",
+    "summary": "Udai Singh II was the ruler of Mewar when Akbar besieged Chittorgarh in 1567–68.",
+    "tenantId": 4,
+    "isVerify": true,
+    "questionTags": "Rajput Kingdoms, Chittorgarh Siege, Udai Singh II, Akbar",
+    "createdDate": "2025-02-19T00:38:45.060735",
+    "options": [
+      {"questionId": 2650, "id": 10397, "title": "Rana Sanga", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2650, "id": 10398, "title": "Maharana Pratap", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2650, "id": 10399, "title": "Rana Kumbha", "tenantId": 4, "isAnswer": false},
+      {"questionId": 2650, "id": 10400, "title": "Udai Singh II", "tenantId": 4, "isAnswer": true}
+    ]
+  }
+]
